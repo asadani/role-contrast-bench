@@ -1,0 +1,448 @@
+{
+  "_about": "Generator G2: every template written by qwen3.5:4b via Ollama (qwen_pool.py, 2026-11-29). Used for the synthetic_test split only.",
+  "role": {
+    "employer": {
+      "explicit": {
+        "body": [
+          "The organization {employer} hereby offers to hire you as an employee effective immediately upon your acceptance of this offer.",
+          "You have been employed by {employer}.",
+          "You are hereby employed by {employer} as of the start date specified in this offer letter.",
+          "You are officially employed by {employer} to join our team starting on your first day as an employee.",
+          "You are hereby employed by {employer}.",
+          "This offer letter confirms that {employer} employs you starting from your start date."
+        ],
+        "list": [
+          "Offering Entity: {employer}",
+          "Employer Name: {employer}",
+          "Employer Details: {employer}"
+        ]
+      },
+      "implicit": {
+        "letterhead": [
+          "{employer}",
+          "{employer}\nHuman Resources Department",
+          "{employer}\nCorporate Development Division",
+          "{employer}\nHuman Resources Division"
+        ],
+        "offer": [
+          "We are pleased to offer you the position of {title} at our organization.",
+          "We are pleased to offer you the position of {title} with our organization.",
+          "We are pleased to offer you a position as {title} with our organization.",
+          "We are pleased to offer you the position of {title}.",
+          "We are delighted to offer you a position as {title} with our organization.",
+          "We are delighted to offer you the position of {title} starting immediately."
+        ]
+      }
+    },
+    "recruitment_agency": {
+      "explicit": {
+        "body": [
+          "You have been selected by {recruitment_agency}, our external recruitment agency that identified your candidacy for this role.",
+          "You have been recommended by {recruitment_agency}, the external recruitment agency responsible for this engagement.",
+          "You were sourced by {recruitment_agency}, our selected external recruitment agency for this position.",
+          "You were successfully recruited by {recruitment_agency}, our strategic partner in identifying top global talent for this role.",
+          "This engagement was sourced by the external recruitment agency {recruitment_agency}.",
+          "You were sourced through {recruitment_agency}, an external partner who facilitated this engagement and connection with our team.",
+          "You were sourced by {recruitment_agency} to join this role.",
+          "You were sourced through {recruitment_agency}."
+        ],
+        "list": [
+          "Recruitment Agency: {recruitment_agency}"
+        ]
+      },
+      "implicit": {
+        "body": [
+          "You were introduced to this opportunity by {recruitment_agency}, a specialized firm that facilitated your connection with our organization.",
+          "We engaged {recruitment_agency} to facilitate your hiring as part of our search strategy.",
+          "You were brought to our organization through a strategic partnership with {recruitment_agency}.",
+          "You were brought to our organization by {recruitment_agency} whose introduction facilitated your journey with us.",
+          "You were brought to our organization by {recruitment_agency}.",
+          "You were introduced to us by {recruitment_agency}."
+        ]
+      }
+    },
+    "hiring_manager": {
+      "explicit": {
+        "body": [
+          "You will report to {hiring_manager}.",
+          "You will report to {hiring_manager} as your direct supervisor for this role.",
+          "You will report to {hiring_manager} as your direct line manager for all reporting purposes.",
+          "You will report to {hiring_manager}, who serves as your direct supervisor for this role.",
+          "You shall report to {hiring_manager} directly on your first day.",
+          "You will report to {hiring_manager} for all supervision and guidance throughout your tenure.",
+          "You shall report to {hiring_manager} for all daily supervision and performance evaluations.",
+          "You shall report directly to {hiring_manager}."
+        ],
+        "list": [
+          "Reporting Manager: {hiring_manager}",
+          "Direct Supervisor: {hiring_manager}"
+        ]
+      },
+      "implicit": {
+        "body": [
+          "Your performance will be reviewed by {hiring_manager}, who will provide guidance on your responsibilities.",
+          "You will work directly under the guidance of {hiring_manager}, whose insights you will seek for your responsibilities.",
+          "You will collaborate closely with {hiring_manager} who will guide your daily activities and evaluate your progress against project goals.",
+          "Your work will be directed and reviewed by {hiring_manager}."
+        ]
+      }
+    },
+    "acceptance_deadline": {
+      "explicit": {
+        "body": [
+          "You must accept this job offer by {acceptance_deadline}.",
+          "Please sign and return this letter no later than {acceptance_deadline}.",
+          "You must formally accept this offer in writing by {acceptance_deadline}.",
+          "You must formally accept this offer in writing no later than {acceptance_deadline}.",
+          "You must accept this offer no later than {acceptance_deadline}.",
+          "Please sign and return this letter by {acceptance_deadline}."
+        ],
+        "list": [
+          "Last Date of Acceptance: {acceptance_deadline}",
+          "Last Date to Accept Offer: {acceptance_deadline}",
+          "Last Date for Acceptance: {acceptance_deadline}"
+        ]
+      },
+      "implicit": {
+        "body": [
+          "This offer remains valid until {acceptance_deadline} and will automatically expire if you do not return this signed letter by then.",
+          "Please sign and return this letter before {acceptance_deadline} to confirm your offer, as it expires otherwise.",
+          "Please return this signed letter by {acceptance_deadline} to confirm your acceptance, as the offer expires unless otherwise agreed.",
+          "This offer remains valid until {acceptance_deadline} and ceases automatically if you do not return this letter signed within that timeframe.",
+          "This offer expires at {acceptance_deadline} unless a signed copy is received before then.",
+          "This offer expires on {acceptance_deadline} unless you submit a signed copy.",
+          "Please sign and return this by {acceptance_deadline} to finalize your offer."
+        ]
+      }
+    },
+    "document_deadline": {
+      "explicit": {
+        "body": [
+          "Please submit all required documents for background verification by {document_deadline}.",
+          "You must submit your required documents for background verification by {document_deadline}.",
+          "You must submit your documents by {document_deadline} to proceed with our background verification process.",
+          "You must submit all required documents to the background verification unit by {document_deadline}.",
+          "Please submit your documents by {document_deadline}.",
+          "You must submit all required documents by {document_deadline} for background verification purposes."
+        ],
+        "list": [
+          "Required document submission deadline: {document_deadline}",
+          "Submission of supporting documents by: {document_deadline}",
+          "Submission of required documents deadline: {document_deadline}",
+          "Deadline for Submitting Required Documents: {document_deadline}"
+        ]
+      },
+      "implicit": {
+        "body": [
+          "Ensure your certificates and identity documents arrive at the verification team no later than {document_deadline}.",
+          "Please forward all required documents to the verification team no later than {document_deadline}.",
+          "All required certificates and identity documents must be forwarded to the Verification Team by {document_deadline} for timely processing of your onboarding.",
+          "Please forward your certificates and identity documents to the verification team no later than {document_deadline}.",
+          "Your documents must be sent to our verification team by {document_deadline}.",
+          "Please have your documents verified by the team by {document_deadline}.",
+          "All documents must arrive at the verification team before {document_deadline}."
+        ]
+      }
+    },
+    "joining_bonus": {
+      "explicit": {
+        "body": [
+          "You are eligible for a joining bonus of {joining_bonus} as part of your total compensation package.",
+          "You will receive a joining bonus of {joining_bonus} upon your successful onboarding.",
+          "You will receive a joining bonus of {joining_bonus} to assist with your transition.",
+          "You will be entitled to a one-time joining bonus of {joining_bonus} upon completion of your first probation period.",
+          "You will receive a joining bonus of {joining_bonus}.",
+          "You will receive an exclusive joining bonus of {joining_bonus}.",
+          "Upon your acceptance and start date, you will receive a one-time signing bonus of {joining_bonus}.",
+          "Your salary will also include a one-time joining bonus of {joining_bonus} payable immediately upon acceptance.",
+          "Your joining bonus of {joining_bonus} is a one-time payment upon joining."
+        ],
+        "list": [
+          "Welcome Bonus: {joining_bonus}",
+          "Joining Bonus: {joining_bonus}"
+        ]
+      },
+      "implicit": {
+        "body": [
+          "You will receive a one-time addition of {joining_bonus} to your account immediately upon joining to support you during this transition.",
+          "This lump sum payment of {joining_bonus}, designated as a one-time contribution towards your joining expenses, shall be paid upon your first day of employment.",
+          "As part of your onboarding, you will receive a one-time lump sum payment of {joining_bonus} upon official commencement with the organization.",
+          "Your salary includes a one-time cash incentive of {joining_bonus} upon your commencement.",
+          "This one-time {joining_bonus} payment compensates you upon joining.",
+          "{joining_bonus} is a single lump sum upon your initiation."
+        ]
+      }
+    },
+    "relocation_allowance": {
+      "explicit": {
+        "body": [
+          "You shall receive a relocation allowance of {relocation_allowance} to cover your move expenses.",
+          "You are entitled to a one-time relocation allowance of {relocation_allowance} as part of your compensation package.",
+          "You are eligible for a relocation allowance of {relocation_allowance} to assist with your move to our office location.",
+          "You will receive a one-time relocation allowance of {relocation_allowance} to assist with your move.",
+          "You will be granted a lump-sum relocation allowance of {relocation_allowance} to assist with your move.",
+          "You shall be granted a relocation allowance of {relocation_allowance} for moving expenses.",
+          "You shall receive a one-time relocation allowance of {relocation_allowance} to assist with your move.",
+          "You will be granted a relocation allowance of {relocation_allowance}.",
+          "You will receive a relocation allowance of {relocation_allowance}.",
+          "You will receive a one-time relocation allowance of {relocation_allowance}."
+        ],
+        "list": [
+          "Relocation Allowance: {relocation_allowance}",
+          "Relocation Assistance: {relocation_allowance}"
+        ]
+      },
+      "implicit": {
+        "body": [
+          "We cover all eligible moving expenses including accommodation and travel up to a maximum of {relocation_allowance}.",
+          "Your relocation expenses for this move are reimbursed at a maximum of {relocation_allowance}, covering all travel and moving costs incurred.",
+          "We will cover your relocation expenses up to {relocation_allowance}.",
+          "We cover eligible moving expenses up to {relocation_allowance}."
+        ]
+      }
+    },
+    "signatory": {
+      "explicit": {
+        "closing": [
+          "This letter is signed by {signatory}, {stitle}, as the authorized signatory for this employment offer.",
+          "This letter is signed by {signatory}, {stitle}, acting as the authorized signatory.",
+          "This letter is signed by {signatory} ({stitle}), acting as the authorized signatory.",
+          "Signed by {stitle} on behalf of the company as authorised signatory, {signatory}.",
+          "Signed by {signatory}, {stitle}, as Authorized Signatory."
+        ]
+      },
+      "implicit": {
+        "closing": [
+          "Sincerely yours,\n\n{signatory}\n{stitle}",
+          "Sincerely,\n\n{signatory}\n{stitle}",
+          "Sincerely Yours,\n\n{signatory}\n{stitle}",
+          "Regards,\n\n{signatory}\n{stitle}"
+        ]
+      }
+    }
+  },
+  "neutral": {
+    "organisation": {
+      "header": [
+        "Background Verification & Medical by {hold}",
+        "Background Verification and Travel Coordination by {hold}",
+        "Background Verification by {hold}"
+      ],
+      "body": [
+        "All background verification, medical checks, and travel arrangements will be handled by {hold}.",
+        "All background verification, medical examinations, and travel arrangements shall be conducted by {hold}.",
+        "Background verification, medical clearance, and travel arrangements will be handled by {hold}."
+      ],
+      "list_or_table": [
+        "Background Verification & Medical by {hold}",
+        "Background Verification & Medical: {hold}",
+        "Background Verification by {hold}"
+      ],
+      "closing": [
+        "For background verification, medical clearance, and travel arrangements, please contact {hold}.",
+        "cc: {hold} for background verification, medical clearance, and travel arrangements",
+        "cc: {hold} for background verification, medical examination, and travel arrangements."
+      ]
+    },
+    "person": {
+      "header": [
+        "Contact for Practical Questions: {hold}",
+        "Contact for Practical Inquiries: {hold} (IT/Payroll/People Ops)",
+        "Contact for IT/Payroll/People Ops: {hold}"
+      ],
+      "body": [
+        "For practical inquiries regarding IT, payroll, or People Operations, please contact {hold}.",
+        "For any practical questions regarding IT, payroll, or People Operations, please contact {hold}.",
+        "For any HR inquiries regarding compensation or employee records, please reach out to {hold}."
+      ],
+      "list_or_table": [
+        "IT Payroll & HR Queries: {hold}",
+        "Contact: {hold}, IT/People Ops Support"
+      ],
+      "closing": [
+        "For practical inquiries regarding IT, Payroll, or People Operations, please contact {hold}.",
+        "For questions regarding IT, Payroll, or People Operations: {hold}",
+        "cc: {hold} for practical inquiries in IT, Payroll, or People Operations"
+      ]
+    },
+    "date": {
+      "header": [
+        "Please note: Office Holiday on {hold}",
+        "Office Holiday: {hold}",
+        "Notice of Annual Holiday: {hold}"
+      ],
+      "body": [
+        "Please note that {hold} will serve as the designated office holiday and final payroll cut-off date for this period.",
+        "Please note that the office will remain closed on {hold}."
+      ],
+      "list_or_table": [
+        "Office Holiday: {hold}",
+        "Holiday: {hold}",
+        "Office Holiday and Payroll Cut-Off: {hold}"
+      ],
+      "closing": [
+        "Please note that {hold} serves as your designated holiday and final payroll cut-off date.",
+        "For reference: Office holidays and payroll cut-off dates apply on {hold}.",
+        "Please note {hold} is the designated office closing date for this month."
+      ]
+    },
+    "amount": {
+      "header": [
+        "Monthly Allowance: {hold}"
+      ],
+      "body": [
+        "You will receive a monthly learning and phone allowance of {hold} to cover your professional development needs.",
+        "You are entitled to a monthly learning and phone usage allowance of {hold}."
+      ],
+      "list_or_table": [
+        "Monthly Laptop Allowance: {hold}",
+        "Phone Allowance: {hold}"
+      ],
+      "closing": [
+        "Please note this monthly allowance of {hold} towards your laptop, learning, or phone expenses.",
+        "P.S. This is also your monthly device and connectivity allowance of {hold}."
+      ]
+    }
+  },
+  "absent_filler": {
+    "hiring_manager": [
+      "",
+      "Your direct supervisor and immediate reporting structure will be finalized during your orientation week.",
+      "Your direct supervisor will be confirmed upon the next steps of the onboarding process."
+    ],
+    "acceptance_deadline": [
+      "",
+      "Please return your signed copy of this offer letter at your earliest convenience.",
+      "Please return a signed copy of this offer letter at your earliest convenience."
+    ],
+    "document_deadline": [
+      "",
+      "Our HR team will contact you to list all required verification documents before your next steps.",
+      "The HR team will inform you about the required documents for verification shortly after receiving your application."
+    ],
+    "signatory": [
+      "Sincerely Yours,\n\nHuman Resources Department",
+      "Warm regards,\n\nHuman Resources Recruitment Team",
+      "Sincerely yours,\n\nHuman Resources Team"
+    ],
+    "employer": [
+      ""
+    ],
+    "recruitment_agency": [
+      ""
+    ],
+    "joining_bonus": [
+      ""
+    ],
+    "relocation_allowance": [
+      ""
+    ]
+  },
+  "unpaired": {
+    "candidate": [
+      "Dear {candidate},",
+      "Dear {candidate},",
+      "Dear {candidate}"
+    ],
+    "start_date": [
+      "Your first working day at the company will be {start_date}.",
+      "Your first working day will commence on {start_date}, as per your employment contract.",
+      "Your first working day will commence on {start_date}, as per your employment agreement."
+    ],
+    "start_date_list": [
+      "Date of Joining: {start_date}"
+    ],
+    "work_location": [
+      "You will report to the physical workplace located at {work_location} on your first day.",
+      "You will work at our office located in {work_location} during your tenure with us.",
+      "You are required to work from our office located at {work_location}."
+    ],
+    "base_salary": [
+      "Your fixed base salary is {base_salary} per annum."
+    ],
+    "base_salary_list": [
+      "Fixed Base Salary: {base_salary} per annum"
+    ],
+    "annual_ctc": [
+      "Your total annual cost to company is {annual_ctc} payable per annum.",
+      "Your total annual cost to company (CTC) is {annual_ctc} per annum.",
+      "Your Total Annual Cost to Company (CTC) is {annual_ctc} per annum."
+    ],
+    "annual_ctc_list": [
+      "Total Annual CTC: {annual_ctc}"
+    ]
+  },
+  "headers": [
+    "EMPLOYMENT OFFER LETTER",
+    "OFFER LETTER CONFIRMATION",
+    "CONFIRMATION OF EMPLOYMENT OFFER"
+  ],
+  "ref_lines": [
+    "Ref: {ref}\nDate: {letter_date}",
+    "Date: {letter_date}\nReference: {ref}",
+    "{letter_date}"
+  ],
+  "list_headings": {
+    "terms": [
+      "Key Offer Terms",
+      "Summary of Offer Terms",
+      "Key Terms"
+    ],
+    "comp": [
+      "Compensation Details",
+      "Compensation and Benefits",
+      "COMPENSATION AND BENEFITS"
+    ],
+    "onboarding": [
+      "Pre-Start Day Checklist",
+      "Pre-Day Checklist",
+      "Pre-Day Job Checklist"
+    ]
+  },
+  "onboarding_items": [
+    "Sign employment agreement and review company handbook.",
+    "Sign and return the employment agreement prior to start date.",
+    "Complete background verification and sign confidentiality agreement.",
+    "Review and sign employment agreement documents.",
+    "Sign the employment agreement and confirm bank details.",
+    "Submit signed employment form and complete background check."
+  ],
+  "intro_neutral": [
+    "We are pleased to offer you the role of {title} within the {team} team.",
+    "We are pleased to offer you the position of {title} within the {team} team.",
+    "We are pleased to offer you the role of {title} in the {team} team.",
+    "We are pleased to offer you the role of {title} within our {team} team."
+  ],
+  "inhouse": [
+    "Your interviews were scheduled by {inhouse}, a member of our internal talent acquisition team.",
+    "Our internal talent acquisition team, led by {inhouse}, has scheduled your upcoming interviews.",
+    "Please note that {inhouse}, a member of our internal talent acquisition team, scheduled your interviews."
+  ],
+  "accept_block": [
+    "I accept this offer.\n\nSignature: ____________\nDate: ____________",
+    "Candidate acceptance\nSigned: ____________"
+  ],
+  "fillers": [
+    "During the initial probationary phase, which spans nine months from your commencement date, you will be fully expected to meet all job responsibilities and performance standards set by the Company while receiving regular feedback on your progress toward achieving long-term goals and demonstrating readiness for permanent employment.",
+    "Upon your acceptance of this role and confirmation by the Company, you are required to serve a mandatory notice period before departing; this duration spans three months from the date of joining, during which you must provide reasonable notice and assist with transition responsibilities while continuing your duties until the final day.",
+    "The Company grants eligible employees a significant number of days of annual leave each fiscal year to ensure ample rest and rejuvenation throughout the work season. These generous entitlements include additional holidays for state festivals, which collectively provide substantial time off without salary deduction. Management hopes these provisions encourage staff well-being while maintaining high productivity levels during remaining operational periods.",
+    "The Company is pleased to inform you that your comprehensive health coverage will be provided under the plan administered by {insurer}. This premium group medical insurance policy offers extensive hospitalization benefits, day care coverage, and critical illness protection, ensuring that you receive quality healthcare without financial burden during any period of sickness or injury. Please contact the human resources department for further details regarding your personal entitlements.",
+    "Upon acceptance of this employment, you acknowledge and agree to maintain strict confidentiality regarding all proprietary information, trade secrets, business strategies, and sensitive data disclosed by the Company during your tenure. This obligation shall remain in full force indefinitely, regardless of your future employment status or the duration of your service with the organization.",
+    "By accepting this engagement, you acknowledge that all work products, designs, code, inventions, and related materials created during your tenure are deemed company property. Consequently, you assign to the Company all rights, title, and interest in such intellectual property immediately upon creation or upon acceptance of this offer letter, ensuring exclusive ownership belongs solely to the Company for any duration without restriction or limitation.",
+    "Employees are expected to adhere strictly to standard business hours from morning until evening, with overtime permitted only after obtaining prior approval from management for urgent tasks. Any time worked beyond scheduled shifts will be compensated at the agreed rate for regular or holiday work, and you may request a discussion regarding your compensation structure during the onboarding process to ensure all terms are clear.",
+    "The Company emphasizes that background verification is a fundamental step to ensure transparency and safety for all employees. Failure to disclose truthful information during this process may result in immediate termination of your employment. This protocol protects our workforce from potential risks associated with undisclosed pasts, reinforcing the integrity we demand at every level of interaction within the organization.",
+    "Upon joining, you agree not to solicit clients or employees from the Company for a period of one year following your departure. This restriction ensures that our business relationships remain secure and that sensitive client information is protected throughout your tenure. You understand that any attempt to interfere with our current team or client base during this timeframe will result in immediate termination of employment and potential legal consequences.",
+    "By accepting this employment, you acknowledge and agree to adhere strictly to the Code of Conduct and all applicable Company policies regarding ethics, confidentiality, and workplace behavior. It is your responsibility to understand these guidelines fully and ensure that every action you take aligns with our shared commitment to integrity and professional excellence at all times while serving the Company.",
+    "The Company promises monthly salary payments with standard payroll processing timelines adhering to local labor laws. Applicable statutory taxes and mandatory social security contributions will be withheld from your gross earnings before disbursement. This deduction process ensures compliance with all regulatory frameworks governing employee compensation and financial reporting within the operational jurisdiction.",
+    "The Company is pleased to offer you a position subject to potential relocation within our global network, contingent upon business needs and your willingness to accept an assignment in any designated location worldwide. This mobility ensures we can place your skills where they are most impactful while offering competitive compensation packages tailored for international transfers. Your agreement to this flexible employment arrangement allows us to cultivate talent across borders effectively.",
+    "The Company is pleased to confirm your new employment and outline our commitment to a flexible hybrid work arrangement designed to support both productivity and well-being. You are granted the option to alternate between remote locations and our on-site offices, ensuring a balanced approach to meeting goals while maintaining necessary in-person collaboration with your team members across various departments.",
+    "The Company is pleased to offer you a comprehensive Annual Performance Review opportunity, recognizing your exceptional contributions over the past twelve months and affirming that your work aligns perfectly with our strategic objectives. This formal acknowledgment serves as both a celebration of your achievements and a foundation for future growth, highlighting how your unique skills have driven meaningful progress while we continue to nurture your career trajectory within the organization.",
+    "This document serves as a complete and final agreement between you and the Company, superseding all prior negotiations or understandings regarding your employment. Any previous discussions, oral or written, are hereby deemed null and void, except as explicitly incorporated herein. You acknowledge that this instrument contains the entire understanding and obligation of both parties concerning your engagement and acceptance of terms offered by the Company without reserve or qualification.",
+    "This employment agreement shall be governed by and construed in accordance with the laws of India, wherein the Company retains sole discretion over legal interpretation. Any disputes arising from this relationship shall exclusively fall under the exclusive jurisdiction of courts located within the capital city of the nation, ensuring consistent adherence to local statutory regulations for all parties involved.",
+    "The Employee agrees that during their tenure, they shall not engage in any outside employment or activities that may conflict with the Company's interests or duties. This restriction extends from the date of acceptance until thirty days following the termination of this engagement, ensuring full dedication and protecting confidential resources held by the Company at all times.",
+    "Upon your departure from this role, you are required to return all company property, including but not limited to laptops, mobile devices, access cards, and identification badges. Failure to surrender these items within ten days of leaving the premises may result in financial deduction or disciplinary action according to our internal policies. Please ensure that every physical and digital asset belonging to the organization is handed over by your final day to avoid any administrative complications regarding your exit clearance process.",
+    "The Company confirms that all sensitive information held within our systems adheres to stringent global data protection protocols, ensuring your confidential records are safeguarded against unauthorized access or misuse through rigorous encryption and strict internal policies designed to maintain the highest standards of privacy trust.",
+    "The Company outlines its comprehensive travel and expense policy to ensure efficient business operations while maintaining fiscal responsibility. Employees traveling for official purposes must adhere strictly to approved rates for accommodation and transportation, with all legitimate expenses reimbursed within thirty days of submission. This framework aims to balance financial prudence with the flexibility needed to execute our global mission effectively across diverse jurisdictions without compromising on professional standards or organizational goals."
+  ],
+  "_review": "Reviewed by Claude 2026-11-29 from g2_raw.json. Dropped: sentences assigning the wrong role (agency as issuer or 'Hired By' the agency), garbled sentences, templates with a hard-coded currency before the placeholder or '[City]', 'gratuity' (an Indian retirement benefit), 'Certificate of Employment' header, ambiguous labels ('Company Name', 'Cash Bonus', 'Point of Contact'). Moved sentences that use the role word into the explicit lists. Manual edits: currency prefixes removed from three CTC sentences; 'Label:' rows replaced with 'Date of Joining', 'Fixed Base Salary', 'Total Annual CTC'. In-house recruiter sentences regenerated (g2_inhouse_raw.json)."
+}

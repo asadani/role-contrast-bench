@@ -1,0 +1,1449 @@
+{
+  "schema_version": "0.1-draft",
+  "split": "calibration",
+  "seed": 11,
+  "families_requested": 32,
+  "balanced": true,
+  "families": [
+    {
+      "family_id": "OLC-001",
+      "split": "calibration",
+      "length_bucket": "medium",
+      "author_id": "claude-g1",
+      "issuer_template": "G1",
+      "source_kind": "synthetic",
+      "contrasts": {
+        "organisation": {
+          "absent_member": "recruitment_agency",
+          "placement": "closing",
+          "wording": "explicit",
+          "duplicate": false
+        },
+        "person": {
+          "absent_member": "signatory",
+          "placement": "body",
+          "wording": "explicit",
+          "duplicate": false
+        },
+        "date": {
+          "absent_member": "acceptance_deadline",
+          "placement": "list_or_table",
+          "wording": "explicit",
+          "duplicate": true
+        },
+        "amount": {
+          "absent_member": "joining_bonus",
+          "placement": "closing",
+          "wording": "explicit",
+          "duplicate": true
+        }
+      },
+      "names": [
+        "Bluepeak Grove Solutions Inc.",
+        "Crestline Recruitment Ltd.",
+        "Elmstead Cross Staffing Private Limited",
+        "Leo Abbott",
+        "Mark Rao",
+        "Naveen Rao",
+        "Priya H. Chopra"
+      ],
+      "generator": "g1.json",
+      "words": 324
+    },
+    {
+      "family_id": "OLC-002",
+      "split": "calibration",
+      "length_bucket": "short",
+      "author_id": "claude-g1",
+      "issuer_template": "G1",
+      "source_kind": "synthetic",
+      "contrasts": {
+        "organisation": {
+          "absent_member": "recruitment_agency",
+          "placement": "header",
+          "wording": "implicit",
+          "duplicate": false
+        },
+        "person": {
+          "absent_member": "hiring_manager",
+          "placement": "header",
+          "wording": "implicit",
+          "duplicate": false
+        },
+        "date": {
+          "absent_member": "acceptance_deadline",
+          "placement": "list_or_table",
+          "wording": "implicit",
+          "duplicate": true
+        },
+        "amount": {
+          "absent_member": "relocation_allowance",
+          "placement": "body",
+          "wording": "implicit",
+          "duplicate": false
+        }
+      },
+      "names": [
+        "Aarav J. Morgan",
+        "Felix C. Gill",
+        "Jatin Owens",
+        "Jatin S. Fleming",
+        "Quartz Technologies LLP",
+        "Umber Foods",
+        "Willow Foods Private Limited"
+      ],
+      "generator": "g1.json",
+      "words": 126
+    },
+    {
+      "family_id": "OLC-003",
+      "split": "calibration",
+      "length_bucket": "long",
+      "author_id": "claude-g1",
+      "issuer_template": "G1",
+      "source_kind": "synthetic",
+      "contrasts": {
+        "organisation": {
+          "absent_member": "recruitment_agency",
+          "placement": "body",
+          "wording": "explicit",
+          "duplicate": true
+        },
+        "person": {
+          "absent_member": "signatory",
+          "placement": "body",
+          "wording": "explicit",
+          "duplicate": true
+        },
+        "date": {
+          "absent_member": "acceptance_deadline",
+          "placement": "closing",
+          "wording": "implicit",
+          "duplicate": true
+        },
+        "amount": {
+          "absent_member": "joining_bonus",
+          "placement": "list_or_table",
+          "wording": "explicit",
+          "duplicate": false
+        }
+      },
+      "names": [
+        "Ben Coleman",
+        "Divya C. Jain",
+        "Goldcrest Labs Ltd.",
+        "Ironbridge Gate Placements Pvt. Ltd.",
+        "Rekha Agarwal",
+        "Rekha Sullivan",
+        "Sandalwood Networks Pvt. Ltd."
+      ],
+      "generator": "g1.json",
+      "words": 644
+    },
+    {
+      "family_id": "OLC-004",
+      "split": "calibration",
+      "length_bucket": "medium",
+      "author_id": "claude-g1",
+      "issuer_template": "G1",
+      "source_kind": "synthetic",
+      "contrasts": {
+        "organisation": {
+          "absent_member": "employer",
+          "placement": "closing",
+          "wording": "explicit",
+          "duplicate": false
+        },
+        "person": {
+          "absent_member": "hiring_manager",
+          "placement": "list_or_table",
+          "wording": "implicit",
+          "duplicate": false
+        },
+        "date": {
+          "absent_member": "document_deadline",
+          "placement": "header",
+          "wording": "explicit",
+          "duplicate": true
+        },
+        "amount": {
+          "absent_member": "relocation_allowance",
+          "placement": "closing",
+          "wording": "implicit",
+          "duplicate": false
+        }
+      },
+      "names": [
+        "Ben Mehta",
+        "Divya J. Sullivan",
+        "Harish Shah",
+        "Kestrel Gate Energy Ltd.",
+        "Northwind Foods",
+        "Olivine Placements",
+        "Omar N. Patel"
+      ],
+      "generator": "g1.json",
+      "words": 321
+    },
+    {
+      "family_id": "OLC-005",
+      "split": "calibration",
+      "length_bucket": "medium",
+      "author_id": "claude-g1",
+      "issuer_template": "G1",
+      "source_kind": "synthetic",
+      "contrasts": {
+        "organisation": {
+          "absent_member": "employer",
+          "placement": "body",
+          "wording": "explicit",
+          "duplicate": true
+        },
+        "person": {
+          "absent_member": "hiring_manager",
+          "placement": "list_or_table",
+          "wording": "explicit",
+          "duplicate": true
+        },
+        "date": {
+          "absent_member": "acceptance_deadline",
+          "placement": "body",
+          "wording": "implicit",
+          "duplicate": false
+        },
+        "amount": {
+          "absent_member": "joining_bonus",
+          "placement": "header",
+          "wording": "implicit",
+          "duplicate": true
+        }
+      },
+      "names": [
+        "Copperleaf Vale Advisory Ltd.",
+        "Ironbridge Textiles LLP",
+        "Jatin Chopra",
+        "Kestrel Peak Partners Pvt. Ltd.",
+        "Manish Shah",
+        "Pooja E. Agarwal",
+        "Tanvi Keller"
+      ],
+      "generator": "g1.json",
+      "words": 318
+    },
+    {
+      "family_id": "OLC-006",
+      "split": "calibration",
+      "length_bucket": "long",
+      "author_id": "claude-g1",
+      "issuer_template": "G1",
+      "source_kind": "synthetic",
+      "contrasts": {
+        "organisation": {
+          "absent_member": "employer",
+          "placement": "closing",
+          "wording": "explicit",
+          "duplicate": true
+        },
+        "person": {
+          "absent_member": "hiring_manager",
+          "placement": "header",
+          "wording": "implicit",
+          "duplicate": true
+        },
+        "date": {
+          "absent_member": "document_deadline",
+          "placement": "body",
+          "wording": "implicit",
+          "duplicate": true
+        },
+        "amount": {
+          "absent_member": "relocation_allowance",
+          "placement": "closing",
+          "wording": "implicit",
+          "duplicate": true
+        }
+      },
+      "names": [
+        "Bluepeak Point Talent Ltd.",
+        "Daniel C. Saxena",
+        "Manish D. Quinn",
+        "Moorland Staffing Inc.",
+        "Pooja B. Yadav",
+        "Umber Bay Energy LLP",
+        "Varun Varma"
+      ],
+      "generator": "g1.json",
+      "words": 726
+    },
+    {
+      "family_id": "OLC-007",
+      "split": "calibration",
+      "length_bucket": "medium",
+      "author_id": "claude-g1",
+      "issuer_template": "G1",
+      "source_kind": "synthetic",
+      "contrasts": {
+        "organisation": {
+          "absent_member": "recruitment_agency",
+          "placement": "body",
+          "wording": "implicit",
+          "duplicate": false
+        },
+        "person": {
+          "absent_member": "hiring_manager",
+          "placement": "body",
+          "wording": "explicit",
+          "duplicate": false
+        },
+        "date": {
+          "absent_member": "document_deadline",
+          "placement": "body",
+          "wording": "explicit",
+          "duplicate": true
+        },
+        "amount": {
+          "absent_member": "relocation_allowance",
+          "placement": "header",
+          "wording": "implicit",
+          "duplicate": false
+        }
+      },
+      "names": [
+        "Coral Peak Talent",
+        "Harish Gill",
+        "Jatin Carter",
+        "Kestrel Systems LLP",
+        "Kiran S. Sinha",
+        "Leo Kulkarni",
+        "Sandalwood Cross Pharma"
+      ],
+      "generator": "g1.json",
+      "words": 345
+    },
+    {
+      "family_id": "OLC-008",
+      "split": "calibration",
+      "length_bucket": "short",
+      "author_id": "claude-g1",
+      "issuer_template": "G1",
+      "source_kind": "synthetic",
+      "contrasts": {
+        "organisation": {
+          "absent_member": "employer",
+          "placement": "body",
+          "wording": "implicit",
+          "duplicate": false
+        },
+        "person": {
+          "absent_member": "hiring_manager",
+          "placement": "closing",
+          "wording": "explicit",
+          "duplicate": true
+        },
+        "date": {
+          "absent_member": "acceptance_deadline",
+          "placement": "body",
+          "wording": "explicit",
+          "duplicate": false
+        },
+        "amount": {
+          "absent_member": "relocation_allowance",
+          "placement": "header",
+          "wording": "implicit",
+          "duplicate": true
+        }
+      },
+      "names": [
+        "Ben Nair",
+        "Falcon Media",
+        "Kingfisher Pharma Ltd.",
+        "Sakshi Abbott",
+        "Sunil Coleman",
+        "Tanvi D. Abbott",
+        "Tidewater Vale HR LLP"
+      ],
+      "generator": "g1.json",
+      "words": 112
+    },
+    {
+      "family_id": "OLC-009",
+      "split": "calibration",
+      "length_bucket": "long",
+      "author_id": "claude-g1",
+      "issuer_template": "G1",
+      "source_kind": "synthetic",
+      "contrasts": {
+        "organisation": {
+          "absent_member": "recruitment_agency",
+          "placement": "body",
+          "wording": "implicit",
+          "duplicate": true
+        },
+        "person": {
+          "absent_member": "signatory",
+          "placement": "list_or_table",
+          "wording": "implicit",
+          "duplicate": true
+        },
+        "date": {
+          "absent_member": "acceptance_deadline",
+          "placement": "body",
+          "wording": "explicit",
+          "duplicate": true
+        },
+        "amount": {
+          "absent_member": "relocation_allowance",
+          "placement": "list_or_table",
+          "wording": "implicit",
+          "duplicate": false
+        }
+      },
+      "names": [
+        "Akash Fleming",
+        "Arjun Graham",
+        "Crestline Gate Talent LLP",
+        "Elmstead Bridge Retail Ltd.",
+        "Hugo Fleming",
+        "Mohan E. Gill",
+        "Umber Point Textiles Inc."
+      ],
+      "generator": "g1.json",
+      "words": 669
+    },
+    {
+      "family_id": "OLC-010",
+      "split": "calibration",
+      "length_bucket": "medium",
+      "author_id": "claude-g1",
+      "issuer_template": "G1",
+      "source_kind": "synthetic",
+      "contrasts": {
+        "organisation": {
+          "absent_member": "employer",
+          "placement": "header",
+          "wording": "explicit",
+          "duplicate": true
+        },
+        "person": {
+          "absent_member": "signatory",
+          "placement": "closing",
+          "wording": "implicit",
+          "duplicate": false
+        },
+        "date": {
+          "absent_member": "document_deadline",
+          "placement": "list_or_table",
+          "wording": "explicit",
+          "duplicate": false
+        },
+        "amount": {
+          "absent_member": "relocation_allowance",
+          "placement": "closing",
+          "wording": "explicit",
+          "duplicate": true
+        }
+      },
+      "names": [
+        "Harish Abbott",
+        "Kingfisher Stone Works LLP",
+        "Leo D. Agarwal",
+        "Mark P. Sinha",
+        "Sakshi L. Fleming",
+        "Tidewater Vale Foods Inc.",
+        "Willow Health LLP"
+      ],
+      "generator": "g1.json",
+      "words": 302
+    },
+    {
+      "family_id": "OLC-011",
+      "split": "calibration",
+      "length_bucket": "long",
+      "author_id": "claude-g1",
+      "issuer_template": "G1",
+      "source_kind": "synthetic",
+      "contrasts": {
+        "organisation": {
+          "absent_member": "employer",
+          "placement": "list_or_table",
+          "wording": "implicit",
+          "duplicate": true
+        },
+        "person": {
+          "absent_member": "hiring_manager",
+          "placement": "closing",
+          "wording": "explicit",
+          "duplicate": false
+        },
+        "date": {
+          "absent_member": "document_deadline",
+          "placement": "closing",
+          "wording": "explicit",
+          "duplicate": true
+        },
+        "amount": {
+          "absent_member": "joining_bonus",
+          "placement": "list_or_table",
+          "wording": "implicit",
+          "duplicate": false
+        }
+      },
+      "names": [
+        "Falcon Field HR Pvt. Ltd.",
+        "Hugo Hegde",
+        "Jatin Ellis",
+        "Olivine Grove Finserv Private Limited",
+        "Olivine Point Works Ltd.",
+        "Rekha Patel",
+        "Varun Nair"
+      ],
+      "generator": "g1.json",
+      "words": 742
+    },
+    {
+      "family_id": "OLC-012",
+      "split": "calibration",
+      "length_bucket": "medium",
+      "author_id": "claude-g1",
+      "issuer_template": "G1",
+      "source_kind": "synthetic",
+      "contrasts": {
+        "organisation": {
+          "absent_member": "employer",
+          "placement": "list_or_table",
+          "wording": "implicit",
+          "duplicate": false
+        },
+        "person": {
+          "absent_member": "signatory",
+          "placement": "header",
+          "wording": "explicit",
+          "duplicate": false
+        },
+        "date": {
+          "absent_member": "document_deadline",
+          "placement": "header",
+          "wording": "explicit",
+          "duplicate": false
+        },
+        "amount": {
+          "absent_member": "relocation_allowance",
+          "placement": "list_or_table",
+          "wording": "explicit",
+          "duplicate": true
+        }
+      },
+      "names": [
+        "Akash Graham",
+        "Arjun J. Ellis",
+        "Hugo G. Saxena",
+        "Jack S. Quinn",
+        "Umber Cross Partners Private Limited",
+        "Umber Field Systems Private Limited",
+        "Westbrook Point Staffing LLP"
+      ],
+      "generator": "g1.json",
+      "words": 277
+    },
+    {
+      "family_id": "OLC-013",
+      "split": "calibration",
+      "length_bucket": "long",
+      "author_id": "claude-g1",
+      "issuer_template": "G1",
+      "source_kind": "synthetic",
+      "contrasts": {
+        "organisation": {
+          "absent_member": "employer",
+          "placement": "list_or_table",
+          "wording": "explicit",
+          "duplicate": true
+        },
+        "person": {
+          "absent_member": "signatory",
+          "placement": "closing",
+          "wording": "explicit",
+          "duplicate": false
+        },
+        "date": {
+          "absent_member": "acceptance_deadline",
+          "placement": "closing",
+          "wording": "explicit",
+          "duplicate": false
+        },
+        "amount": {
+          "absent_member": "relocation_allowance",
+          "placement": "list_or_table",
+          "wording": "implicit",
+          "duplicate": true
+        }
+      },
+      "names": [
+        "Crestline Energy Private Limited",
+        "Deepa A. Kulkarni",
+        "Hugo S. Varma",
+        "Kingfisher Partners Ltd.",
+        "Oliver J. Varma",
+        "Priya Varma",
+        "Starling Park Placements"
+      ],
+      "generator": "g1.json",
+      "words": 626
+    },
+    {
+      "family_id": "OLC-014",
+      "split": "calibration",
+      "length_bucket": "long",
+      "author_id": "claude-g1",
+      "issuer_template": "G1",
+      "source_kind": "synthetic",
+      "contrasts": {
+        "organisation": {
+          "absent_member": "employer",
+          "placement": "header",
+          "wording": "explicit",
+          "duplicate": false
+        },
+        "person": {
+          "absent_member": "signatory",
+          "placement": "body",
+          "wording": "implicit",
+          "duplicate": true
+        },
+        "date": {
+          "absent_member": "document_deadline",
+          "placement": "closing",
+          "wording": "explicit",
+          "duplicate": false
+        },
+        "amount": {
+          "absent_member": "relocation_allowance",
+          "placement": "closing",
+          "wording": "explicit",
+          "duplicate": false
+        }
+      },
+      "names": [
+        "Adam Mehta",
+        "Ashgrove Stone Talent",
+        "Crestline Staffing LLP",
+        "Felix Hegde",
+        "Oliver G. Shah",
+        "Saffron Bay Foods LLP",
+        "Sunil S. Fleming"
+      ],
+      "generator": "g1.json",
+      "words": 674
+    },
+    {
+      "family_id": "OLC-015",
+      "split": "calibration",
+      "length_bucket": "long",
+      "author_id": "claude-g1",
+      "issuer_template": "G1",
+      "source_kind": "synthetic",
+      "contrasts": {
+        "organisation": {
+          "absent_member": "employer",
+          "placement": "header",
+          "wording": "implicit",
+          "duplicate": true
+        },
+        "person": {
+          "absent_member": "signatory",
+          "placement": "list_or_table",
+          "wording": "explicit",
+          "duplicate": false
+        },
+        "date": {
+          "absent_member": "acceptance_deadline",
+          "placement": "list_or_table",
+          "wording": "implicit",
+          "duplicate": false
+        },
+        "amount": {
+          "absent_member": "joining_bonus",
+          "placement": "list_or_table",
+          "wording": "implicit",
+          "duplicate": true
+        }
+      },
+      "names": [
+        "Bluepeak Bridge Partners",
+        "Hugo Ellis",
+        "Mark Varma",
+        "Tanvi N. Morgan",
+        "Varun C. Walsh",
+        "Vertex Peak Search Ltd.",
+        "Westbrook Hill Analytics Ltd."
+      ],
+      "generator": "g1.json",
+      "words": 667
+    },
+    {
+      "family_id": "OLC-016",
+      "split": "calibration",
+      "length_bucket": "short",
+      "author_id": "claude-g1",
+      "issuer_template": "G1",
+      "source_kind": "synthetic",
+      "contrasts": {
+        "organisation": {
+          "absent_member": "employer",
+          "placement": "list_or_table",
+          "wording": "explicit",
+          "duplicate": false
+        },
+        "person": {
+          "absent_member": "hiring_manager",
+          "placement": "closing",
+          "wording": "implicit",
+          "duplicate": false
+        },
+        "date": {
+          "absent_member": "document_deadline",
+          "placement": "body",
+          "wording": "implicit",
+          "duplicate": false
+        },
+        "amount": {
+          "absent_member": "joining_bonus",
+          "placement": "closing",
+          "wording": "explicit",
+          "duplicate": false
+        }
+      },
+      "names": [
+        "Coral Media LLP",
+        "Crestline Point Advisory",
+        "Deepa Kapoor",
+        "Mohan M. Irving",
+        "Ravi G. Mehta",
+        "Sandalwood Stone Partners Pvt. Ltd.",
+        "Sunil Kulkarni"
+      ],
+      "generator": "g1.json",
+      "words": 105
+    },
+    {
+      "family_id": "OLC-017",
+      "split": "calibration",
+      "length_bucket": "medium",
+      "author_id": "claude-g1",
+      "issuer_template": "G1",
+      "source_kind": "synthetic",
+      "contrasts": {
+        "organisation": {
+          "absent_member": "recruitment_agency",
+          "placement": "list_or_table",
+          "wording": "explicit",
+          "duplicate": false
+        },
+        "person": {
+          "absent_member": "hiring_manager",
+          "placement": "list_or_table",
+          "wording": "explicit",
+          "duplicate": false
+        },
+        "date": {
+          "absent_member": "acceptance_deadline",
+          "placement": "closing",
+          "wording": "implicit",
+          "duplicate": false
+        },
+        "amount": {
+          "absent_member": "joining_bonus",
+          "placement": "body",
+          "wording": "explicit",
+          "duplicate": true
+        }
+      },
+      "names": [
+        "Bhavna S. Rao",
+        "Crestline Grove Media Inc.",
+        "Hugo Gill",
+        "Mark M. Mehta",
+        "Quill Stone Foods Ltd.",
+        "Starling Bridge Textiles LLP",
+        "Sunil A. Jain"
+      ],
+      "generator": "g1.json",
+      "words": 231
+    },
+    {
+      "family_id": "OLC-018",
+      "split": "calibration",
+      "length_bucket": "medium",
+      "author_id": "claude-g1",
+      "issuer_template": "G1",
+      "source_kind": "synthetic",
+      "contrasts": {
+        "organisation": {
+          "absent_member": "employer",
+          "placement": "header",
+          "wording": "implicit",
+          "duplicate": false
+        },
+        "person": {
+          "absent_member": "signatory",
+          "placement": "list_or_table",
+          "wording": "implicit",
+          "duplicate": false
+        },
+        "date": {
+          "absent_member": "document_deadline",
+          "placement": "closing",
+          "wording": "implicit",
+          "duplicate": false
+        },
+        "amount": {
+          "absent_member": "relocation_allowance",
+          "placement": "body",
+          "wording": "explicit",
+          "duplicate": true
+        }
+      },
+      "names": [
+        "Henry S. Coleman",
+        "Juniper Vale Careers",
+        "Mohan R. Yadav",
+        "Starling Placements LLP",
+        "Tanvi P. Rao",
+        "Tom Agarwal",
+        "Westbrook Infra Inc."
+      ],
+      "generator": "g1.json",
+      "words": 327
+    },
+    {
+      "family_id": "OLC-019",
+      "split": "calibration",
+      "length_bucket": "medium",
+      "author_id": "claude-g1",
+      "issuer_template": "G1",
+      "source_kind": "synthetic",
+      "contrasts": {
+        "organisation": {
+          "absent_member": "recruitment_agency",
+          "placement": "body",
+          "wording": "explicit",
+          "duplicate": false
+        },
+        "person": {
+          "absent_member": "signatory",
+          "placement": "header",
+          "wording": "explicit",
+          "duplicate": true
+        },
+        "date": {
+          "absent_member": "document_deadline",
+          "placement": "header",
+          "wording": "implicit",
+          "duplicate": false
+        },
+        "amount": {
+          "absent_member": "relocation_allowance",
+          "placement": "header",
+          "wording": "explicit",
+          "duplicate": true
+        }
+      },
+      "names": [
+        "Coral Hill Consulting Pvt. Ltd.",
+        "Lotus Point Foods",
+        "Naveen Walsh",
+        "Nikhil C. Morgan",
+        "Omar H. Graham",
+        "Tanvi M. Yadav",
+        "Vertex Finserv Inc."
+      ],
+      "generator": "g1.json",
+      "words": 231
+    },
+    {
+      "family_id": "OLC-020",
+      "split": "calibration",
+      "length_bucket": "long",
+      "author_id": "claude-g1",
+      "issuer_template": "G1",
+      "source_kind": "synthetic",
+      "contrasts": {
+        "organisation": {
+          "absent_member": "employer",
+          "placement": "closing",
+          "wording": "implicit",
+          "duplicate": false
+        },
+        "person": {
+          "absent_member": "signatory",
+          "placement": "closing",
+          "wording": "explicit",
+          "duplicate": true
+        },
+        "date": {
+          "absent_member": "acceptance_deadline",
+          "placement": "body",
+          "wording": "implicit",
+          "duplicate": true
+        },
+        "amount": {
+          "absent_member": "relocation_allowance",
+          "placement": "list_or_table",
+          "wording": "explicit",
+          "duplicate": false
+        }
+      },
+      "names": [
+        "Aarav Keller",
+        "Ashgrove Stone Partners",
+        "Bhavna D. Ellis",
+        "Bhavna Patel",
+        "Hugo Graham",
+        "Juniper Field Logistics",
+        "Sandalwood Recruitment Private Limited"
+      ],
+      "generator": "g1.json",
+      "words": 745
+    },
+    {
+      "family_id": "OLC-021",
+      "split": "calibration",
+      "length_bucket": "short",
+      "author_id": "claude-g1",
+      "issuer_template": "G1",
+      "source_kind": "synthetic",
+      "contrasts": {
+        "organisation": {
+          "absent_member": "recruitment_agency",
+          "placement": "closing",
+          "wording": "implicit",
+          "duplicate": false
+        },
+        "person": {
+          "absent_member": "signatory",
+          "placement": "header",
+          "wording": "implicit",
+          "duplicate": true
+        },
+        "date": {
+          "absent_member": "document_deadline",
+          "placement": "body",
+          "wording": "explicit",
+          "duplicate": false
+        },
+        "amount": {
+          "absent_member": "joining_bonus",
+          "placement": "body",
+          "wording": "implicit",
+          "duplicate": true
+        }
+      },
+      "names": [
+        "Ben Abbott",
+        "Henry B. Owens",
+        "Kestrel Media Inc.",
+        "Kiran D. Yadav",
+        "Oliver T. Walsh",
+        "Olivine Peak Solutions",
+        "Quill Bay Solutions Inc."
+      ],
+      "generator": "g1.json",
+      "words": 138
+    },
+    {
+      "family_id": "OLC-022",
+      "split": "calibration",
+      "length_bucket": "medium",
+      "author_id": "claude-g1",
+      "issuer_template": "G1",
+      "source_kind": "synthetic",
+      "contrasts": {
+        "organisation": {
+          "absent_member": "employer",
+          "placement": "body",
+          "wording": "explicit",
+          "duplicate": false
+        },
+        "person": {
+          "absent_member": "signatory",
+          "placement": "body",
+          "wording": "implicit",
+          "duplicate": false
+        },
+        "date": {
+          "absent_member": "acceptance_deadline",
+          "placement": "header",
+          "wording": "explicit",
+          "duplicate": true
+        },
+        "amount": {
+          "absent_member": "relocation_allowance",
+          "placement": "header",
+          "wording": "explicit",
+          "duplicate": false
+        }
+      },
+      "names": [
+        "Deepa T. Yadav",
+        "Elmstead Field Retail LLP",
+        "Ironbridge Vale Networks",
+        "Manish Mehta",
+        "Quill Vale Networks Private Limited",
+        "Ravi H. Yadav",
+        "Ravi K. Nair"
+      ],
+      "generator": "g1.json",
+      "words": 217
+    },
+    {
+      "family_id": "OLC-023",
+      "split": "calibration",
+      "length_bucket": "medium",
+      "author_id": "claude-g1",
+      "issuer_template": "G1",
+      "source_kind": "synthetic",
+      "contrasts": {
+        "organisation": {
+          "absent_member": "employer",
+          "placement": "body",
+          "wording": "implicit",
+          "duplicate": true
+        },
+        "person": {
+          "absent_member": "hiring_manager",
+          "placement": "list_or_table",
+          "wording": "implicit",
+          "duplicate": true
+        },
+        "date": {
+          "absent_member": "document_deadline",
+          "placement": "closing",
+          "wording": "implicit",
+          "duplicate": true
+        },
+        "amount": {
+          "absent_member": "relocation_allowance",
+          "placement": "body",
+          "wording": "explicit",
+          "duplicate": false
+        }
+      },
+      "names": [
+        "Ashgrove Textiles LLP",
+        "Coral Gate Infra Private Limited",
+        "Elmstead Vale Talent LLP",
+        "Mohan A. Ellis",
+        "Rekha J. Gill",
+        "Tom Irving",
+        "Yash Coleman"
+      ],
+      "generator": "g1.json",
+      "words": 330
+    },
+    {
+      "family_id": "OLC-024",
+      "split": "calibration",
+      "length_bucket": "short",
+      "author_id": "claude-g1",
+      "issuer_template": "G1",
+      "source_kind": "synthetic",
+      "contrasts": {
+        "organisation": {
+          "absent_member": "recruitment_agency",
+          "placement": "header",
+          "wording": "implicit",
+          "duplicate": true
+        },
+        "person": {
+          "absent_member": "hiring_manager",
+          "placement": "closing",
+          "wording": "implicit",
+          "duplicate": true
+        },
+        "date": {
+          "absent_member": "document_deadline",
+          "placement": "list_or_table",
+          "wording": "implicit",
+          "duplicate": true
+        },
+        "amount": {
+          "absent_member": "joining_bonus",
+          "placement": "body",
+          "wording": "explicit",
+          "duplicate": false
+        }
+      },
+      "names": [
+        "Akash A. Shetty",
+        "Gaurav M. Carter",
+        "Goldcrest Foods Private Limited",
+        "Quartz Cross Solutions Pvt. Ltd.",
+        "Ravi Rao",
+        "Vertex Bay HR Inc.",
+        "Yash S. Kerr"
+      ],
+      "generator": "g1.json",
+      "words": 135
+    },
+    {
+      "family_id": "OLC-025",
+      "split": "calibration",
+      "length_bucket": "short",
+      "author_id": "claude-g1",
+      "issuer_template": "G1",
+      "source_kind": "synthetic",
+      "contrasts": {
+        "organisation": {
+          "absent_member": "recruitment_agency",
+          "placement": "header",
+          "wording": "explicit",
+          "duplicate": true
+        },
+        "person": {
+          "absent_member": "signatory",
+          "placement": "list_or_table",
+          "wording": "explicit",
+          "duplicate": true
+        },
+        "date": {
+          "absent_member": "acceptance_deadline",
+          "placement": "list_or_table",
+          "wording": "explicit",
+          "duplicate": false
+        },
+        "amount": {
+          "absent_member": "joining_bonus",
+          "placement": "closing",
+          "wording": "implicit",
+          "duplicate": false
+        }
+      },
+      "names": [
+        "Deepa B. Kerr",
+        "Elmstead Gate Advisory Inc.",
+        "Gaurav Walsh",
+        "Goldcrest HR Ltd.",
+        "Ironbridge Cross Technologies",
+        "Kiran Carter",
+        "Mohan L. Kulkarni"
+      ],
+      "generator": "g1.json",
+      "words": 129
+    },
+    {
+      "family_id": "OLC-026",
+      "split": "calibration",
+      "length_bucket": "short",
+      "author_id": "claude-g1",
+      "issuer_template": "G1",
+      "source_kind": "synthetic",
+      "contrasts": {
+        "organisation": {
+          "absent_member": "recruitment_agency",
+          "placement": "list_or_table",
+          "wording": "implicit",
+          "duplicate": true
+        },
+        "person": {
+          "absent_member": "hiring_manager",
+          "placement": "header",
+          "wording": "explicit",
+          "duplicate": true
+        },
+        "date": {
+          "absent_member": "document_deadline",
+          "placement": "list_or_table",
+          "wording": "implicit",
+          "duplicate": false
+        },
+        "amount": {
+          "absent_member": "joining_bonus",
+          "placement": "closing",
+          "wording": "implicit",
+          "duplicate": true
+        }
+      },
+      "names": [
+        "Juniper Foods Private Limited",
+        "Mark J. Jain",
+        "Mark R. Sullivan",
+        "Northwind Retail Inc.",
+        "Olivine Bridge Textiles Private Limited",
+        "Sanjay N. Sullivan",
+        "Tanvi Yadav"
+      ],
+      "generator": "g1.json",
+      "words": 144
+    },
+    {
+      "family_id": "OLC-027",
+      "split": "calibration",
+      "length_bucket": "short",
+      "author_id": "claude-g1",
+      "issuer_template": "G1",
+      "source_kind": "synthetic",
+      "contrasts": {
+        "organisation": {
+          "absent_member": "employer",
+          "placement": "closing",
+          "wording": "implicit",
+          "duplicate": true
+        },
+        "person": {
+          "absent_member": "signatory",
+          "placement": "header",
+          "wording": "implicit",
+          "duplicate": false
+        },
+        "date": {
+          "absent_member": "acceptance_deadline",
+          "placement": "closing",
+          "wording": "explicit",
+          "duplicate": true
+        },
+        "amount": {
+          "absent_member": "joining_bonus",
+          "placement": "header",
+          "wording": "explicit",
+          "duplicate": false
+        }
+      },
+      "names": [
+        "Bhavna Kerr",
+        "Kingfisher Gate Logistics Ltd.",
+        "Leo Walsh",
+        "Northwind Energy Inc.",
+        "Pooja L. Jain",
+        "Sanjay J. Shetty",
+        "Tidewater Peak Finserv Ltd."
+      ],
+      "generator": "g1.json",
+      "words": 134
+    },
+    {
+      "family_id": "OLC-028",
+      "split": "calibration",
+      "length_bucket": "medium",
+      "author_id": "claude-g1",
+      "issuer_template": "G1",
+      "source_kind": "synthetic",
+      "contrasts": {
+        "organisation": {
+          "absent_member": "recruitment_agency",
+          "placement": "list_or_table",
+          "wording": "explicit",
+          "duplicate": true
+        },
+        "person": {
+          "absent_member": "hiring_manager",
+          "placement": "body",
+          "wording": "implicit",
+          "duplicate": false
+        },
+        "date": {
+          "absent_member": "acceptance_deadline",
+          "placement": "header",
+          "wording": "implicit",
+          "duplicate": false
+        },
+        "amount": {
+          "absent_member": "joining_bonus",
+          "placement": "header",
+          "wording": "explicit",
+          "duplicate": true
+        }
+      },
+      "names": [
+        "Akash Abbott",
+        "Lotus Energy Ltd.",
+        "Manish Fleming",
+        "Nikhil Fleming",
+        "Quill Pharma LLP",
+        "Saffron Talent Inc.",
+        "Tanvi N. Irving"
+      ],
+      "generator": "g1.json",
+      "words": 261
+    },
+    {
+      "family_id": "OLC-029",
+      "split": "calibration",
+      "length_bucket": "medium",
+      "author_id": "claude-g1",
+      "issuer_template": "G1",
+      "source_kind": "synthetic",
+      "contrasts": {
+        "organisation": {
+          "absent_member": "recruitment_agency",
+          "placement": "closing",
+          "wording": "implicit",
+          "duplicate": true
+        },
+        "person": {
+          "absent_member": "hiring_manager",
+          "placement": "body",
+          "wording": "implicit",
+          "duplicate": true
+        },
+        "date": {
+          "absent_member": "document_deadline",
+          "placement": "list_or_table",
+          "wording": "explicit",
+          "duplicate": true
+        },
+        "amount": {
+          "absent_member": "joining_bonus",
+          "placement": "header",
+          "wording": "implicit",
+          "duplicate": false
+        }
+      },
+      "names": [
+        "Adam S. Coleman",
+        "Aurora Grove Foods Pvt. Ltd.",
+        "Ben E. Kulkarni",
+        "Hugo V. Shetty",
+        "Kestrel Finserv Pvt. Ltd.",
+        "Sandalwood Bridge Advisory Inc.",
+        "Sanjay S. Saxena"
+      ],
+      "generator": "g1.json",
+      "words": 305
+    },
+    {
+      "family_id": "OLC-030",
+      "split": "calibration",
+      "length_bucket": "medium",
+      "author_id": "claude-g1",
+      "issuer_template": "G1",
+      "source_kind": "synthetic",
+      "contrasts": {
+        "organisation": {
+          "absent_member": "recruitment_agency",
+          "placement": "header",
+          "wording": "explicit",
+          "duplicate": false
+        },
+        "person": {
+          "absent_member": "signatory",
+          "placement": "closing",
+          "wording": "implicit",
+          "duplicate": true
+        },
+        "date": {
+          "absent_member": "document_deadline",
+          "placement": "header",
+          "wording": "implicit",
+          "duplicate": true
+        },
+        "amount": {
+          "absent_member": "relocation_allowance",
+          "placement": "body",
+          "wording": "implicit",
+          "duplicate": true
+        }
+      },
+      "names": [
+        "Bhavna K. Kulkarni",
+        "Hugo N. Irving",
+        "Juniper Works Inc.",
+        "Manish P. Morgan",
+        "Nikhil G. Agarwal",
+        "Pinnacle Gate Pharma",
+        "Starling Gate Technologies Private Limited"
+      ],
+      "generator": "g1.json",
+      "words": 276
+    },
+    {
+      "family_id": "OLC-031",
+      "split": "calibration",
+      "length_bucket": "long",
+      "author_id": "claude-g1",
+      "issuer_template": "G1",
+      "source_kind": "synthetic",
+      "contrasts": {
+        "organisation": {
+          "absent_member": "recruitment_agency",
+          "placement": "list_or_table",
+          "wording": "implicit",
+          "duplicate": false
+        },
+        "person": {
+          "absent_member": "hiring_manager",
+          "placement": "header",
+          "wording": "explicit",
+          "duplicate": false
+        },
+        "date": {
+          "absent_member": "acceptance_deadline",
+          "placement": "header",
+          "wording": "implicit",
+          "duplicate": true
+        },
+        "amount": {
+          "absent_member": "joining_bonus",
+          "placement": "body",
+          "wording": "implicit",
+          "duplicate": false
+        }
+      },
+      "names": [
+        "Bhavna Mehta",
+        "Gaurav N. Carter",
+        "Juniper Finserv Pvt. Ltd.",
+        "Mark K. Patel",
+        "Omar Jain",
+        "Starling Partners Ltd.",
+        "Tidewater Bridge Placements Inc."
+      ],
+      "generator": "g1.json",
+      "words": 684
+    },
+    {
+      "family_id": "OLC-032",
+      "split": "calibration",
+      "length_bucket": "long",
+      "author_id": "claude-g1",
+      "issuer_template": "G1",
+      "source_kind": "synthetic",
+      "contrasts": {
+        "organisation": {
+          "absent_member": "recruitment_agency",
+          "placement": "closing",
+          "wording": "explicit",
+          "duplicate": true
+        },
+        "person": {
+          "absent_member": "hiring_manager",
+          "placement": "body",
+          "wording": "explicit",
+          "duplicate": true
+        },
+        "date": {
+          "absent_member": "acceptance_deadline",
+          "placement": "header",
+          "wording": "explicit",
+          "duplicate": false
+        },
+        "amount": {
+          "absent_member": "joining_bonus",
+          "placement": "list_or_table",
+          "wording": "explicit",
+          "duplicate": true
+        }
+      },
+      "names": [
+        "Ashgrove Staffing",
+        "Divya P. Shah",
+        "Felix M. Agarwal",
+        "Goldcrest Bay Infra Ltd.",
+        "Granite Vale Solutions Ltd.",
+        "Naveen E. Kerr",
+        "Sakshi G. Irving"
+      ],
+      "generator": "g1.json",
+      "words": 639
+    }
+  ]
+}

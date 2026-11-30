@@ -1,0 +1,1449 @@
+{
+  "schema_version": "0.1-draft",
+  "split": "synthetic_test",
+  "seed": 31,
+  "families_requested": 32,
+  "balanced": true,
+  "families": [
+    {
+      "family_id": "OLT-001",
+      "split": "synthetic_test",
+      "length_bucket": "medium",
+      "author_id": "qwen3.5-4b-g2",
+      "issuer_template": "G2",
+      "source_kind": "synthetic",
+      "contrasts": {
+        "organisation": {
+          "absent_member": "recruitment_agency",
+          "placement": "list_or_table",
+          "wording": "implicit",
+          "duplicate": false
+        },
+        "person": {
+          "absent_member": "hiring_manager",
+          "placement": "list_or_table",
+          "wording": "implicit",
+          "duplicate": true
+        },
+        "date": {
+          "absent_member": "document_deadline",
+          "placement": "closing",
+          "wording": "explicit",
+          "duplicate": false
+        },
+        "amount": {
+          "absent_member": "joining_bonus",
+          "placement": "body",
+          "wording": "explicit",
+          "duplicate": true
+        }
+      },
+      "names": [
+        "Alice R. Khan",
+        "Gita N. Jensen",
+        "Meridian Energy Private Limited",
+        "Nora J. Das",
+        "Orchid Point Networks",
+        "Vidya L. Dawson",
+        "Yarrow Health Private Limited"
+      ],
+      "generator": "g2.json",
+      "words": 340
+    },
+    {
+      "family_id": "OLT-002",
+      "split": "synthetic_test",
+      "length_bucket": "long",
+      "author_id": "qwen3.5-4b-g2",
+      "issuer_template": "G2",
+      "source_kind": "synthetic",
+      "contrasts": {
+        "organisation": {
+          "absent_member": "recruitment_agency",
+          "placement": "closing",
+          "wording": "implicit",
+          "duplicate": true
+        },
+        "person": {
+          "absent_member": "hiring_manager",
+          "placement": "closing",
+          "wording": "implicit",
+          "duplicate": false
+        },
+        "date": {
+          "absent_member": "document_deadline",
+          "placement": "list_or_table",
+          "wording": "implicit",
+          "duplicate": false
+        },
+        "amount": {
+          "absent_member": "joining_bonus",
+          "placement": "body",
+          "wording": "implicit",
+          "duplicate": false
+        }
+      },
+      "names": [
+        "Iris Turner",
+        "Isha Novak",
+        "Meera Das",
+        "Rahul E. Sen",
+        "Riverstone Foods Ltd.",
+        "Rosewood Logistics LLP",
+        "Summit Bridge Systems Pvt. Ltd."
+      ],
+      "generator": "g2.json",
+      "words": 1115
+    },
+    {
+      "family_id": "OLT-003",
+      "split": "synthetic_test",
+      "length_bucket": "long",
+      "author_id": "qwen3.5-4b-g2",
+      "issuer_template": "G2",
+      "source_kind": "synthetic",
+      "contrasts": {
+        "organisation": {
+          "absent_member": "employer",
+          "placement": "body",
+          "wording": "explicit",
+          "duplicate": false
+        },
+        "person": {
+          "absent_member": "signatory",
+          "placement": "list_or_table",
+          "wording": "explicit",
+          "duplicate": false
+        },
+        "date": {
+          "absent_member": "acceptance_deadline",
+          "placement": "list_or_table",
+          "wording": "implicit",
+          "duplicate": false
+        },
+        "amount": {
+          "absent_member": "relocation_allowance",
+          "placement": "body",
+          "wording": "implicit",
+          "duplicate": true
+        }
+      },
+      "names": [
+        "Asha M. Doyle",
+        "Lata Parker",
+        "Nimbus Park HR Ltd.",
+        "Paula J. Parker",
+        "Silverline Networks Ltd.",
+        "Valley Partners",
+        "Vidya Menon"
+      ],
+      "generator": "g2.json",
+      "words": 1126
+    },
+    {
+      "family_id": "OLT-004",
+      "split": "synthetic_test",
+      "length_bucket": "short",
+      "author_id": "qwen3.5-4b-g2",
+      "issuer_template": "G2",
+      "source_kind": "synthetic",
+      "contrasts": {
+        "organisation": {
+          "absent_member": "employer",
+          "placement": "header",
+          "wording": "implicit",
+          "duplicate": true
+        },
+        "person": {
+          "absent_member": "hiring_manager",
+          "placement": "closing",
+          "wording": "implicit",
+          "duplicate": true
+        },
+        "date": {
+          "absent_member": "document_deadline",
+          "placement": "header",
+          "wording": "explicit",
+          "duplicate": true
+        },
+        "amount": {
+          "absent_member": "joining_bonus",
+          "placement": "header",
+          "wording": "explicit",
+          "duplicate": true
+        }
+      },
+      "names": [
+        "Clara L. Foster",
+        "Iris Singh",
+        "Nandini Mishra",
+        "Pranav Bennett",
+        "Redwood Point Textiles Private Limited",
+        "Summit Energy Inc.",
+        "Thistle Networks"
+      ],
+      "generator": "g2.json",
+      "words": 139
+    },
+    {
+      "family_id": "OLT-005",
+      "split": "synthetic_test",
+      "length_bucket": "medium",
+      "author_id": "qwen3.5-4b-g2",
+      "issuer_template": "G2",
+      "source_kind": "synthetic",
+      "contrasts": {
+        "organisation": {
+          "absent_member": "employer",
+          "placement": "list_or_table",
+          "wording": "implicit",
+          "duplicate": true
+        },
+        "person": {
+          "absent_member": "signatory",
+          "placement": "header",
+          "wording": "explicit",
+          "duplicate": true
+        },
+        "date": {
+          "absent_member": "acceptance_deadline",
+          "placement": "body",
+          "wording": "explicit",
+          "duplicate": false
+        },
+        "amount": {
+          "absent_member": "relocation_allowance",
+          "placement": "list_or_table",
+          "wording": "implicit",
+          "duplicate": false
+        }
+      },
+      "names": [
+        "Alice S. Hayes",
+        "Brightpath Consulting LLP",
+        "Lighthouse Grove Foods Ltd.",
+        "Lina S. Pillai",
+        "Sameer D. Jensen",
+        "Summit Finserv",
+        "Zoya J. Singh"
+      ],
+      "generator": "g2.json",
+      "words": 290
+    },
+    {
+      "family_id": "OLT-006",
+      "split": "synthetic_test",
+      "length_bucket": "medium",
+      "author_id": "qwen3.5-4b-g2",
+      "issuer_template": "G2",
+      "source_kind": "synthetic",
+      "contrasts": {
+        "organisation": {
+          "absent_member": "employer",
+          "placement": "list_or_table",
+          "wording": "explicit",
+          "duplicate": false
+        },
+        "person": {
+          "absent_member": "hiring_manager",
+          "placement": "list_or_table",
+          "wording": "explicit",
+          "duplicate": false
+        },
+        "date": {
+          "absent_member": "document_deadline",
+          "placement": "list_or_table",
+          "wording": "explicit",
+          "duplicate": false
+        },
+        "amount": {
+          "absent_member": "joining_bonus",
+          "placement": "list_or_table",
+          "wording": "implicit",
+          "duplicate": false
+        }
+      },
+      "names": [
+        "Dev C. Turner",
+        "Julia D. Bennett",
+        "Peregrine Park Networks Ltd.",
+        "Pranav Dawson",
+        "Shreya P. Pillai",
+        "Valley Talent Ltd.",
+        "Yarrow HR LLP"
+      ],
+      "generator": "g2.json",
+      "words": 380
+    },
+    {
+      "family_id": "OLT-007",
+      "split": "synthetic_test",
+      "length_bucket": "medium",
+      "author_id": "qwen3.5-4b-g2",
+      "issuer_template": "G2",
+      "source_kind": "synthetic",
+      "contrasts": {
+        "organisation": {
+          "absent_member": "recruitment_agency",
+          "placement": "closing",
+          "wording": "implicit",
+          "duplicate": false
+        },
+        "person": {
+          "absent_member": "signatory",
+          "placement": "body",
+          "wording": "explicit",
+          "duplicate": true
+        },
+        "date": {
+          "absent_member": "acceptance_deadline",
+          "placement": "header",
+          "wording": "explicit",
+          "duplicate": true
+        },
+        "amount": {
+          "absent_member": "joining_bonus",
+          "placement": "closing",
+          "wording": "implicit",
+          "duplicate": false
+        }
+      },
+      "names": [
+        "Alice Sen",
+        "Emma Das",
+        "Lighthouse Analytics Pvt. Ltd.",
+        "Pranav B. Foster",
+        "Redwood Recruitment Ltd.",
+        "Rosewood Cross Infra Inc.",
+        "Tara V. Barker"
+      ],
+      "generator": "g2.json",
+      "words": 387
+    },
+    {
+      "family_id": "OLT-008",
+      "split": "synthetic_test",
+      "length_bucket": "medium",
+      "author_id": "qwen3.5-4b-g2",
+      "issuer_template": "G2",
+      "source_kind": "synthetic",
+      "contrasts": {
+        "organisation": {
+          "absent_member": "recruitment_agency",
+          "placement": "header",
+          "wording": "explicit",
+          "duplicate": true
+        },
+        "person": {
+          "absent_member": "signatory",
+          "placement": "list_or_table",
+          "wording": "implicit",
+          "duplicate": false
+        },
+        "date": {
+          "absent_member": "acceptance_deadline",
+          "placement": "closing",
+          "wording": "explicit",
+          "duplicate": false
+        },
+        "amount": {
+          "absent_member": "joining_bonus",
+          "placement": "header",
+          "wording": "implicit",
+          "duplicate": true
+        }
+      },
+      "names": [
+        "Nimbus Logistics LLP",
+        "Rahul Hughes",
+        "Rohan Bennett",
+        "Sameer M. Sen",
+        "Summit Cross Textiles Inc.",
+        "Tara Thomas",
+        "Thistle Finserv Inc."
+      ],
+      "generator": "g2.json",
+      "words": 357
+    },
+    {
+      "family_id": "OLT-009",
+      "split": "synthetic_test",
+      "length_bucket": "short",
+      "author_id": "qwen3.5-4b-g2",
+      "issuer_template": "G2",
+      "source_kind": "synthetic",
+      "contrasts": {
+        "organisation": {
+          "absent_member": "employer",
+          "placement": "closing",
+          "wording": "implicit",
+          "duplicate": true
+        },
+        "person": {
+          "absent_member": "hiring_manager",
+          "placement": "list_or_table",
+          "wording": "explicit",
+          "duplicate": true
+        },
+        "date": {
+          "absent_member": "document_deadline",
+          "placement": "header",
+          "wording": "explicit",
+          "duplicate": false
+        },
+        "amount": {
+          "absent_member": "joining_bonus",
+          "placement": "body",
+          "wording": "explicit",
+          "duplicate": false
+        }
+      },
+      "names": [
+        "Clara T. Reddy",
+        "Nandini J. Parker",
+        "Nora P. Iyer",
+        "Pranav Das",
+        "Rosewood Stone Staffing LLP",
+        "Summit Health Inc.",
+        "Tamarind Networks"
+      ],
+      "generator": "g2.json",
+      "words": 127
+    },
+    {
+      "family_id": "OLT-010",
+      "split": "synthetic_test",
+      "length_bucket": "medium",
+      "author_id": "qwen3.5-4b-g2",
+      "issuer_template": "G2",
+      "source_kind": "synthetic",
+      "contrasts": {
+        "organisation": {
+          "absent_member": "employer",
+          "placement": "body",
+          "wording": "implicit",
+          "duplicate": true
+        },
+        "person": {
+          "absent_member": "signatory",
+          "placement": "body",
+          "wording": "implicit",
+          "duplicate": true
+        },
+        "date": {
+          "absent_member": "document_deadline",
+          "placement": "body",
+          "wording": "implicit",
+          "duplicate": true
+        },
+        "amount": {
+          "absent_member": "relocation_allowance",
+          "placement": "header",
+          "wording": "implicit",
+          "duplicate": false
+        }
+      },
+      "names": [
+        "Beacon Logistics Inc.",
+        "Clara Ghosh",
+        "Iris L. Turner",
+        "Nora Lawson",
+        "Oakridge Finserv Pvt. Ltd.",
+        "Uday E. Russo",
+        "Yarrow Placements Private Limited"
+      ],
+      "generator": "g2.json",
+      "words": 311
+    },
+    {
+      "family_id": "OLT-011",
+      "split": "synthetic_test",
+      "length_bucket": "long",
+      "author_id": "qwen3.5-4b-g2",
+      "issuer_template": "G2",
+      "source_kind": "synthetic",
+      "contrasts": {
+        "organisation": {
+          "absent_member": "employer",
+          "placement": "closing",
+          "wording": "explicit",
+          "duplicate": false
+        },
+        "person": {
+          "absent_member": "hiring_manager",
+          "placement": "header",
+          "wording": "explicit",
+          "duplicate": true
+        },
+        "date": {
+          "absent_member": "document_deadline",
+          "placement": "list_or_table",
+          "wording": "explicit",
+          "duplicate": true
+        },
+        "amount": {
+          "absent_member": "relocation_allowance",
+          "placement": "header",
+          "wording": "explicit",
+          "duplicate": true
+        }
+      },
+      "names": [
+        "Asha Reddy",
+        "Fernhill HR Pvt. Ltd.",
+        "Monsoon Park Works Private Limited",
+        "Neha Barker",
+        "Rahul Pillai",
+        "Tamarind Bay Staffing LLP",
+        "Tara R. Iyer"
+      ],
+      "generator": "g2.json",
+      "words": 1449
+    },
+    {
+      "family_id": "OLT-012",
+      "split": "synthetic_test",
+      "length_bucket": "medium",
+      "author_id": "qwen3.5-4b-g2",
+      "issuer_template": "G2",
+      "source_kind": "synthetic",
+      "contrasts": {
+        "organisation": {
+          "absent_member": "recruitment_agency",
+          "placement": "body",
+          "wording": "explicit",
+          "duplicate": true
+        },
+        "person": {
+          "absent_member": "signatory",
+          "placement": "list_or_table",
+          "wording": "explicit",
+          "duplicate": true
+        },
+        "date": {
+          "absent_member": "acceptance_deadline",
+          "placement": "header",
+          "wording": "implicit",
+          "duplicate": true
+        },
+        "amount": {
+          "absent_member": "relocation_allowance",
+          "placement": "list_or_table",
+          "wording": "implicit",
+          "duplicate": true
+        }
+      },
+      "names": [
+        "Farah Barker",
+        "Grace E. Young",
+        "Grace J. Pandey",
+        "Nimbus Systems",
+        "Pranav G. Sen",
+        "Redwood Bridge Solutions Ltd.",
+        "Thistle Infra"
+      ],
+      "generator": "g2.json",
+      "words": 421
+    },
+    {
+      "family_id": "OLT-013",
+      "split": "synthetic_test",
+      "length_bucket": "short",
+      "author_id": "qwen3.5-4b-g2",
+      "issuer_template": "G2",
+      "source_kind": "synthetic",
+      "contrasts": {
+        "organisation": {
+          "absent_member": "employer",
+          "placement": "list_or_table",
+          "wording": "implicit",
+          "duplicate": false
+        },
+        "person": {
+          "absent_member": "signatory",
+          "placement": "closing",
+          "wording": "implicit",
+          "duplicate": true
+        },
+        "date": {
+          "absent_member": "acceptance_deadline",
+          "placement": "body",
+          "wording": "explicit",
+          "duplicate": true
+        },
+        "amount": {
+          "absent_member": "relocation_allowance",
+          "placement": "closing",
+          "wording": "implicit",
+          "duplicate": true
+        }
+      },
+      "names": [
+        "Fernhill Field Logistics LLP",
+        "Kavya K. Reddy",
+        "Lighthouse Talent Ltd.",
+        "Lina Lawson",
+        "Pranav T. Dawson",
+        "Uday E. Jensen",
+        "Zenith Peak Technologies"
+      ],
+      "generator": "g2.json",
+      "words": 139
+    },
+    {
+      "family_id": "OLT-014",
+      "split": "synthetic_test",
+      "length_bucket": "long",
+      "author_id": "qwen3.5-4b-g2",
+      "issuer_template": "G2",
+      "source_kind": "synthetic",
+      "contrasts": {
+        "organisation": {
+          "absent_member": "employer",
+          "placement": "list_or_table",
+          "wording": "explicit",
+          "duplicate": true
+        },
+        "person": {
+          "absent_member": "hiring_manager",
+          "placement": "header",
+          "wording": "implicit",
+          "duplicate": true
+        },
+        "date": {
+          "absent_member": "acceptance_deadline",
+          "placement": "closing",
+          "wording": "implicit",
+          "duplicate": true
+        },
+        "amount": {
+          "absent_member": "joining_bonus",
+          "placement": "closing",
+          "wording": "explicit",
+          "duplicate": false
+        }
+      },
+      "names": [
+        "Ananya Foster",
+        "Brightpath Media Ltd.",
+        "Fernhill Field Works LLP",
+        "Pranav Reddy",
+        "Silverline Grove Solutions Inc.",
+        "Tara Bennett",
+        "Vidya Dawson"
+      ],
+      "generator": "g2.json",
+      "words": 877
+    },
+    {
+      "family_id": "OLT-015",
+      "split": "synthetic_test",
+      "length_bucket": "long",
+      "author_id": "qwen3.5-4b-g2",
+      "issuer_template": "G2",
+      "source_kind": "synthetic",
+      "contrasts": {
+        "organisation": {
+          "absent_member": "recruitment_agency",
+          "placement": "body",
+          "wording": "implicit",
+          "duplicate": true
+        },
+        "person": {
+          "absent_member": "hiring_manager",
+          "placement": "header",
+          "wording": "implicit",
+          "duplicate": false
+        },
+        "date": {
+          "absent_member": "document_deadline",
+          "placement": "header",
+          "wording": "implicit",
+          "duplicate": false
+        },
+        "amount": {
+          "absent_member": "relocation_allowance",
+          "placement": "header",
+          "wording": "implicit",
+          "duplicate": true
+        }
+      },
+      "names": [
+        "Asha H. Joshi",
+        "Brightpath Energy Private Limited",
+        "Fernhill Bay Systems",
+        "Kavya Barker",
+        "Kavya T. Iyer",
+        "Monsoon Textiles Ltd.",
+        "Nora Bhatt"
+      ],
+      "generator": "g2.json",
+      "words": 1013
+    },
+    {
+      "family_id": "OLT-016",
+      "split": "synthetic_test",
+      "length_bucket": "short",
+      "author_id": "qwen3.5-4b-g2",
+      "issuer_template": "G2",
+      "source_kind": "synthetic",
+      "contrasts": {
+        "organisation": {
+          "absent_member": "recruitment_agency",
+          "placement": "header",
+          "wording": "implicit",
+          "duplicate": true
+        },
+        "person": {
+          "absent_member": "hiring_manager",
+          "placement": "body",
+          "wording": "explicit",
+          "duplicate": true
+        },
+        "date": {
+          "absent_member": "acceptance_deadline",
+          "placement": "header",
+          "wording": "implicit",
+          "duplicate": false
+        },
+        "amount": {
+          "absent_member": "joining_bonus",
+          "placement": "list_or_table",
+          "wording": "explicit",
+          "duplicate": true
+        }
+      },
+      "names": [
+        "Ananya G. Novak",
+        "Grace V. Bennett",
+        "Lina Pillai",
+        "Mina Thomas",
+        "Rosewood Stone Health Private Limited",
+        "Thistle Bay Infra",
+        "Zenith Park Placements Pvt. Ltd."
+      ],
+      "generator": "g2.json",
+      "words": 141
+    },
+    {
+      "family_id": "OLT-017",
+      "split": "synthetic_test",
+      "length_bucket": "medium",
+      "author_id": "qwen3.5-4b-g2",
+      "issuer_template": "G2",
+      "source_kind": "synthetic",
+      "contrasts": {
+        "organisation": {
+          "absent_member": "recruitment_agency",
+          "placement": "list_or_table",
+          "wording": "explicit",
+          "duplicate": false
+        },
+        "person": {
+          "absent_member": "signatory",
+          "placement": "closing",
+          "wording": "explicit",
+          "duplicate": false
+        },
+        "date": {
+          "absent_member": "acceptance_deadline",
+          "placement": "body",
+          "wording": "implicit",
+          "duplicate": true
+        },
+        "amount": {
+          "absent_member": "relocation_allowance",
+          "placement": "list_or_table",
+          "wording": "explicit",
+          "duplicate": true
+        }
+      },
+      "names": [
+        "Aditi C. Das",
+        "Cedar Pharma LLP",
+        "Pallavi B. Pandey",
+        "Rahul T. Bennett",
+        "Tara Fernandes",
+        "Thistle Recruitment LLP",
+        "Yarrow Careers"
+      ],
+      "generator": "g2.json",
+      "words": 317
+    },
+    {
+      "family_id": "OLT-018",
+      "split": "synthetic_test",
+      "length_bucket": "long",
+      "author_id": "qwen3.5-4b-g2",
+      "issuer_template": "G2",
+      "source_kind": "synthetic",
+      "contrasts": {
+        "organisation": {
+          "absent_member": "recruitment_agency",
+          "placement": "closing",
+          "wording": "explicit",
+          "duplicate": true
+        },
+        "person": {
+          "absent_member": "hiring_manager",
+          "placement": "body",
+          "wording": "explicit",
+          "duplicate": false
+        },
+        "date": {
+          "absent_member": "document_deadline",
+          "placement": "body",
+          "wording": "explicit",
+          "duplicate": false
+        },
+        "amount": {
+          "absent_member": "relocation_allowance",
+          "placement": "header",
+          "wording": "explicit",
+          "duplicate": false
+        }
+      },
+      "names": [
+        "Brightpath Cross Media Pvt. Ltd.",
+        "Dev Parker",
+        "Fernhill Solutions LLP",
+        "Nora D. Menon",
+        "Orchid Advisory Pvt. Ltd.",
+        "Sameer S. Verma",
+        "Uday V. Khan"
+      ],
+      "generator": "g2.json",
+      "words": 1441
+    },
+    {
+      "family_id": "OLT-019",
+      "split": "synthetic_test",
+      "length_bucket": "medium",
+      "author_id": "qwen3.5-4b-g2",
+      "issuer_template": "G2",
+      "source_kind": "synthetic",
+      "contrasts": {
+        "organisation": {
+          "absent_member": "recruitment_agency",
+          "placement": "header",
+          "wording": "implicit",
+          "duplicate": false
+        },
+        "person": {
+          "absent_member": "signatory",
+          "placement": "closing",
+          "wording": "explicit",
+          "duplicate": true
+        },
+        "date": {
+          "absent_member": "document_deadline",
+          "placement": "closing",
+          "wording": "explicit",
+          "duplicate": true
+        },
+        "amount": {
+          "absent_member": "joining_bonus",
+          "placement": "header",
+          "wording": "explicit",
+          "duplicate": false
+        }
+      },
+      "names": [
+        "Driftwood Park Careers Pvt. Ltd.",
+        "Fernhill Foods Ltd.",
+        "Lighthouse Logistics",
+        "Mina Foster",
+        "Tara V. Turner",
+        "Vera Russo",
+        "Zoya Foster"
+      ],
+      "generator": "g2.json",
+      "words": 273
+    },
+    {
+      "family_id": "OLT-020",
+      "split": "synthetic_test",
+      "length_bucket": "medium",
+      "author_id": "qwen3.5-4b-g2",
+      "issuer_template": "G2",
+      "source_kind": "synthetic",
+      "contrasts": {
+        "organisation": {
+          "absent_member": "recruitment_agency",
+          "placement": "body",
+          "wording": "implicit",
+          "duplicate": false
+        },
+        "person": {
+          "absent_member": "hiring_manager",
+          "placement": "header",
+          "wording": "explicit",
+          "duplicate": false
+        },
+        "date": {
+          "absent_member": "document_deadline",
+          "placement": "closing",
+          "wording": "implicit",
+          "duplicate": false
+        },
+        "amount": {
+          "absent_member": "relocation_allowance",
+          "placement": "closing",
+          "wording": "explicit",
+          "duplicate": false
+        }
+      },
+      "names": [
+        "Clara Hughes",
+        "Harbor Infra Ltd.",
+        "Meridian Finserv Pvt. Ltd.",
+        "Neha T. Doyle",
+        "Rahul K. Pandey",
+        "Redwood Field Finserv Ltd.",
+        "Sameer Young"
+      ],
+      "generator": "g2.json",
+      "words": 439
+    },
+    {
+      "family_id": "OLT-021",
+      "split": "synthetic_test",
+      "length_bucket": "short",
+      "author_id": "qwen3.5-4b-g2",
+      "issuer_template": "G2",
+      "source_kind": "synthetic",
+      "contrasts": {
+        "organisation": {
+          "absent_member": "employer",
+          "placement": "body",
+          "wording": "implicit",
+          "duplicate": false
+        },
+        "person": {
+          "absent_member": "signatory",
+          "placement": "header",
+          "wording": "explicit",
+          "duplicate": false
+        },
+        "date": {
+          "absent_member": "document_deadline",
+          "placement": "header",
+          "wording": "implicit",
+          "duplicate": true
+        },
+        "amount": {
+          "absent_member": "relocation_allowance",
+          "placement": "body",
+          "wording": "implicit",
+          "duplicate": false
+        }
+      },
+      "names": [
+        "Ananya Turner",
+        "Fernhill Bridge Labs LLP",
+        "Lucy Dawson",
+        "Nora V. Turner",
+        "Pallavi N. Russo",
+        "Summit Systems Ltd.",
+        "Yarrow Staffing"
+      ],
+      "generator": "g2.json",
+      "words": 130
+    },
+    {
+      "family_id": "OLT-022",
+      "split": "synthetic_test",
+      "length_bucket": "long",
+      "author_id": "qwen3.5-4b-g2",
+      "issuer_template": "G2",
+      "source_kind": "synthetic",
+      "contrasts": {
+        "organisation": {
+          "absent_member": "recruitment_agency",
+          "placement": "header",
+          "wording": "explicit",
+          "duplicate": false
+        },
+        "person": {
+          "absent_member": "signatory",
+          "placement": "closing",
+          "wording": "implicit",
+          "duplicate": false
+        },
+        "date": {
+          "absent_member": "document_deadline",
+          "placement": "body",
+          "wording": "implicit",
+          "duplicate": false
+        },
+        "amount": {
+          "absent_member": "joining_bonus",
+          "placement": "list_or_table",
+          "wording": "implicit",
+          "duplicate": true
+        }
+      },
+      "names": [
+        "Alice G. Sharma",
+        "Ember Consulting",
+        "Lighthouse Works",
+        "Meera D. Young",
+        "Nora Iyer",
+        "Peregrine Peak Textiles Ltd.",
+        "Zoya Khan"
+      ],
+      "generator": "g2.json",
+      "words": 1186
+    },
+    {
+      "family_id": "OLT-023",
+      "split": "synthetic_test",
+      "length_bucket": "long",
+      "author_id": "qwen3.5-4b-g2",
+      "issuer_template": "G2",
+      "source_kind": "synthetic",
+      "contrasts": {
+        "organisation": {
+          "absent_member": "recruitment_agency",
+          "placement": "closing",
+          "wording": "explicit",
+          "duplicate": false
+        },
+        "person": {
+          "absent_member": "signatory",
+          "placement": "header",
+          "wording": "implicit",
+          "duplicate": true
+        },
+        "date": {
+          "absent_member": "acceptance_deadline",
+          "placement": "list_or_table",
+          "wording": "explicit",
+          "duplicate": false
+        },
+        "amount": {
+          "absent_member": "relocation_allowance",
+          "placement": "list_or_table",
+          "wording": "explicit",
+          "duplicate": false
+        }
+      },
+      "names": [
+        "Larkspur Retail",
+        "Lata Joshi",
+        "Redwood Solutions Pvt. Ltd.",
+        "Rosewood Stone Retail LLP",
+        "Shreya Pillai",
+        "Tara B. Sen",
+        "Vera G. Hughes"
+      ],
+      "generator": "g2.json",
+      "words": 1317
+    },
+    {
+      "family_id": "OLT-024",
+      "split": "synthetic_test",
+      "length_bucket": "short",
+      "author_id": "qwen3.5-4b-g2",
+      "issuer_template": "G2",
+      "source_kind": "synthetic",
+      "contrasts": {
+        "organisation": {
+          "absent_member": "recruitment_agency",
+          "placement": "list_or_table",
+          "wording": "implicit",
+          "duplicate": true
+        },
+        "person": {
+          "absent_member": "hiring_manager",
+          "placement": "closing",
+          "wording": "explicit",
+          "duplicate": false
+        },
+        "date": {
+          "absent_member": "document_deadline",
+          "placement": "closing",
+          "wording": "implicit",
+          "duplicate": true
+        },
+        "amount": {
+          "absent_member": "joining_bonus",
+          "placement": "closing",
+          "wording": "implicit",
+          "duplicate": true
+        }
+      },
+      "names": [
+        "Banyan Infra",
+        "Larkspur Health",
+        "Lina Barker",
+        "Meera N. Iyer",
+        "Oakridge Textiles Inc.",
+        "Paula R. Doyle",
+        "Shreya Foster"
+      ],
+      "generator": "g2.json",
+      "words": 146
+    },
+    {
+      "family_id": "OLT-025",
+      "split": "synthetic_test",
+      "length_bucket": "long",
+      "author_id": "qwen3.5-4b-g2",
+      "issuer_template": "G2",
+      "source_kind": "synthetic",
+      "contrasts": {
+        "organisation": {
+          "absent_member": "employer",
+          "placement": "header",
+          "wording": "explicit",
+          "duplicate": false
+        },
+        "person": {
+          "absent_member": "signatory",
+          "placement": "list_or_table",
+          "wording": "implicit",
+          "duplicate": true
+        },
+        "date": {
+          "absent_member": "acceptance_deadline",
+          "placement": "list_or_table",
+          "wording": "explicit",
+          "duplicate": true
+        },
+        "amount": {
+          "absent_member": "joining_bonus",
+          "placement": "header",
+          "wording": "implicit",
+          "duplicate": false
+        }
+      },
+      "names": [
+        "Alice B. Russo",
+        "Julia Young",
+        "Lata J. Parker",
+        "Rosewood Cross Energy Pvt. Ltd.",
+        "Rosewood Works Private Limited",
+        "Tamarind HR LLP",
+        "Uday M. Young"
+      ],
+      "generator": "g2.json",
+      "words": 881
+    },
+    {
+      "family_id": "OLT-026",
+      "split": "synthetic_test",
+      "length_bucket": "short",
+      "author_id": "qwen3.5-4b-g2",
+      "issuer_template": "G2",
+      "source_kind": "synthetic",
+      "contrasts": {
+        "organisation": {
+          "absent_member": "recruitment_agency",
+          "placement": "body",
+          "wording": "explicit",
+          "duplicate": false
+        },
+        "person": {
+          "absent_member": "signatory",
+          "placement": "body",
+          "wording": "implicit",
+          "duplicate": false
+        },
+        "date": {
+          "absent_member": "acceptance_deadline",
+          "placement": "header",
+          "wording": "explicit",
+          "duplicate": false
+        },
+        "amount": {
+          "absent_member": "relocation_allowance",
+          "placement": "closing",
+          "wording": "implicit",
+          "duplicate": false
+        }
+      },
+      "names": [
+        "Jasper Logistics LLP",
+        "Julia Bennett",
+        "Julia Sen",
+        "Nandini J. Singh",
+        "Nimbus Health Pvt. Ltd.",
+        "Redwood Health",
+        "Sameer C. Das"
+      ],
+      "generator": "g2.json",
+      "words": 120
+    },
+    {
+      "family_id": "OLT-027",
+      "split": "synthetic_test",
+      "length_bucket": "short",
+      "author_id": "qwen3.5-4b-g2",
+      "issuer_template": "G2",
+      "source_kind": "synthetic",
+      "contrasts": {
+        "organisation": {
+          "absent_member": "employer",
+          "placement": "body",
+          "wording": "explicit",
+          "duplicate": true
+        },
+        "person": {
+          "absent_member": "hiring_manager",
+          "placement": "body",
+          "wording": "implicit",
+          "duplicate": true
+        },
+        "date": {
+          "absent_member": "acceptance_deadline",
+          "placement": "closing",
+          "wording": "implicit",
+          "duplicate": false
+        },
+        "amount": {
+          "absent_member": "relocation_allowance",
+          "placement": "body",
+          "wording": "explicit",
+          "duplicate": true
+        }
+      },
+      "names": [
+        "Asha Bhatt",
+        "Clara T. Singh",
+        "Fernhill Bridge Works Private Limited",
+        "Oakridge Bridge Talent Inc.",
+        "Paula Parker",
+        "Redwood Staffing",
+        "Uday Lawson"
+      ],
+      "generator": "g2.json",
+      "words": 146
+    },
+    {
+      "family_id": "OLT-028",
+      "split": "synthetic_test",
+      "length_bucket": "medium",
+      "author_id": "qwen3.5-4b-g2",
+      "issuer_template": "G2",
+      "source_kind": "synthetic",
+      "contrasts": {
+        "organisation": {
+          "absent_member": "employer",
+          "placement": "closing",
+          "wording": "explicit",
+          "duplicate": true
+        },
+        "person": {
+          "absent_member": "hiring_manager",
+          "placement": "body",
+          "wording": "implicit",
+          "duplicate": false
+        },
+        "date": {
+          "absent_member": "acceptance_deadline",
+          "placement": "body",
+          "wording": "implicit",
+          "duplicate": false
+        },
+        "amount": {
+          "absent_member": "relocation_allowance",
+          "placement": "closing",
+          "wording": "explicit",
+          "duplicate": true
+        }
+      },
+      "names": [
+        "Cedar Bridge Solutions Private Limited",
+        "Dev Turner",
+        "Lucy Iyer",
+        "Maple Health LLP",
+        "Shreya Doyle",
+        "Valley Bay Consulting Private Limited",
+        "Vera Verma"
+      ],
+      "generator": "g2.json",
+      "words": 253
+    },
+    {
+      "family_id": "OLT-029",
+      "split": "synthetic_test",
+      "length_bucket": "medium",
+      "author_id": "qwen3.5-4b-g2",
+      "issuer_template": "G2",
+      "source_kind": "synthetic",
+      "contrasts": {
+        "organisation": {
+          "absent_member": "recruitment_agency",
+          "placement": "list_or_table",
+          "wording": "explicit",
+          "duplicate": true
+        },
+        "person": {
+          "absent_member": "signatory",
+          "placement": "header",
+          "wording": "implicit",
+          "duplicate": false
+        },
+        "date": {
+          "absent_member": "document_deadline",
+          "placement": "list_or_table",
+          "wording": "implicit",
+          "duplicate": true
+        },
+        "amount": {
+          "absent_member": "joining_bonus",
+          "placement": "list_or_table",
+          "wording": "explicit",
+          "duplicate": false
+        }
+      },
+      "names": [
+        "Clara V. Hayes",
+        "Clara Verma",
+        "Julia K. Verma",
+        "Maple Pharma Private Limited",
+        "Pranav T. Lawson",
+        "Redwood Careers Private Limited",
+        "Summit Media LLP"
+      ],
+      "generator": "g2.json",
+      "words": 348
+    },
+    {
+      "family_id": "OLT-030",
+      "split": "synthetic_test",
+      "length_bucket": "medium",
+      "author_id": "qwen3.5-4b-g2",
+      "issuer_template": "G2",
+      "source_kind": "synthetic",
+      "contrasts": {
+        "organisation": {
+          "absent_member": "employer",
+          "placement": "header",
+          "wording": "implicit",
+          "duplicate": false
+        },
+        "person": {
+          "absent_member": "hiring_manager",
+          "placement": "list_or_table",
+          "wording": "implicit",
+          "duplicate": false
+        },
+        "date": {
+          "absent_member": "document_deadline",
+          "placement": "body",
+          "wording": "explicit",
+          "duplicate": true
+        },
+        "amount": {
+          "absent_member": "joining_bonus",
+          "placement": "closing",
+          "wording": "explicit",
+          "duplicate": true
+        }
+      },
+      "names": [
+        "Dev T. Joshi",
+        "Driftwood Grove Health Ltd.",
+        "Hollybrook Works",
+        "Nandini C. Doyle",
+        "Tamarind Bridge Foods Pvt. Ltd.",
+        "Uday M. Thomas",
+        "Vera Novak"
+      ],
+      "generator": "g2.json",
+      "words": 438
+    },
+    {
+      "family_id": "OLT-031",
+      "split": "synthetic_test",
+      "length_bucket": "medium",
+      "author_id": "qwen3.5-4b-g2",
+      "issuer_template": "G2",
+      "source_kind": "synthetic",
+      "contrasts": {
+        "organisation": {
+          "absent_member": "employer",
+          "placement": "closing",
+          "wording": "implicit",
+          "duplicate": false
+        },
+        "person": {
+          "absent_member": "hiring_manager",
+          "placement": "closing",
+          "wording": "explicit",
+          "duplicate": true
+        },
+        "date": {
+          "absent_member": "acceptance_deadline",
+          "placement": "list_or_table",
+          "wording": "implicit",
+          "duplicate": true
+        },
+        "amount": {
+          "absent_member": "relocation_allowance",
+          "placement": "body",
+          "wording": "explicit",
+          "duplicate": false
+        }
+      },
+      "names": [
+        "Cedar Bridge Works LLP",
+        "Dev L. Pandey",
+        "Gita H. Khan",
+        "Neha S. Menon",
+        "Nimbus Media Private Limited",
+        "Oakridge Media Private Limited",
+        "Zoya Ghosh"
+      ],
+      "generator": "g2.json",
+      "words": 308
+    },
+    {
+      "family_id": "OLT-032",
+      "split": "synthetic_test",
+      "length_bucket": "long",
+      "author_id": "qwen3.5-4b-g2",
+      "issuer_template": "G2",
+      "source_kind": "synthetic",
+      "contrasts": {
+        "organisation": {
+          "absent_member": "employer",
+          "placement": "header",
+          "wording": "explicit",
+          "duplicate": true
+        },
+        "person": {
+          "absent_member": "signatory",
+          "placement": "body",
+          "wording": "explicit",
+          "duplicate": false
+        },
+        "date": {
+          "absent_member": "acceptance_deadline",
+          "placement": "closing",
+          "wording": "explicit",
+          "duplicate": true
+        },
+        "amount": {
+          "absent_member": "joining_bonus",
+          "placement": "body",
+          "wording": "implicit",
+          "duplicate": true
+        }
+      },
+      "names": [
+        "Dev Mishra",
+        "Pallavi Iyer",
+        "Peregrine Bay Technologies Private Limited",
+        "Riverstone Textiles LLP",
+        "Tamarind Search LLP",
+        "Tara D. Singh",
+        "Vera H. Fernandes"
+      ],
+      "generator": "g2.json",
+      "words": 1339
+    }
+  ]
+}

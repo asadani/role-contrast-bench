@@ -1,0 +1,479 @@
+{
+  "schema_version": "0.1-draft",
+  "note": "Release field set for offer letters. d0 is the terse label, d1 the canonical definition (draft). d2-d6 are independent wordings from different sources that never saw d1, the annotator notes or any letter: d2 Codex, d3 local Qwen, d4 Claude in candidate voice (same assistant as d1; tagged so results can be split by source), d5 Gemini, d6 GPT. See descriptions/PROMPT.md. Annotator notes are for labelling only and are never shown to a model.",
+  "contrast_pairs": {
+    "organisation": [
+      "employer",
+      "recruitment_agency"
+    ],
+    "person": [
+      "hiring_manager",
+      "signatory"
+    ],
+    "date": [
+      "acceptance_deadline",
+      "document_deadline"
+    ],
+    "amount": [
+      "joining_bonus",
+      "relocation_allowance"
+    ]
+  },
+  "fields": {
+    "employer": {
+      "type": "organisation",
+      "cardinality": "single",
+      "descriptions": {
+        "d0": {
+          "text": "employer",
+          "author": "draft"
+        },
+        "d1": {
+          "text": "The organisation that will employ the candidate under this offer.",
+          "author": "draft"
+        },
+        "d2": {
+          "text": "Find the company or organization offering the role.",
+          "author": "codex/hr_ops"
+        },
+        "d3": {
+          "text": "Please extract the name of the employer from this job offer letter.",
+          "author": "qwen3.5:4b/developer"
+        },
+        "d4": {
+          "text": "Which company is giving me this job?",
+          "author": "claude/candidate"
+        },
+        "d5": {
+          "text": "Find the legal entity or company name extending the job offer.",
+          "author": "gemini/hr_ops"
+        },
+        "d6": {
+          "text": "Identify the legal employing entity issuing the employment offer.",
+          "author": "gpt/hr_ops"
+        }
+      },
+      "annotator_notes": "The legal employer, including a staffing agency that is the employer of record. Not the client site, parent group, recruitment agency or a previous employer. A letterhead alone does not establish the role unless the letter's first-person offer comes from that organisation."
+    },
+    "recruitment_agency": {
+      "type": "organisation",
+      "cardinality": "single",
+      "descriptions": {
+        "d0": {
+          "text": "recruitment agency",
+          "author": "draft"
+        },
+        "d1": {
+          "text": "The external recruitment agency that sourced or placed the candidate for this role.",
+          "author": "draft"
+        },
+        "d2": {
+          "text": "Find the name of the external recruitment or staffing agency identified as having recruited or placed the candidate.",
+          "author": "codex/hr_ops"
+        },
+        "d3": {
+          "text": "Find the name of the recruitment agency mentioned in this offer letter.",
+          "author": "qwen3.5:4b/developer"
+        },
+        "d4": {
+          "text": "Which outside agency or consultancy found me and connected me to this company?",
+          "author": "claude/candidate"
+        },
+        "d5": {
+          "text": "Extract the name of the third-party staffing firm or recruitment agency that sourced or placed the candidate.",
+          "author": "gemini/hr_ops"
+        },
+        "d6": {
+          "text": "Find the name of the external recruitment agency, staffing firm, or placement consultancy that facilitated the candidate's recruitment.",
+          "author": "gpt/hr_ops"
+        }
+      },
+      "annotator_notes": "An external recruitment agency, staffing firm or search firm. Not an internal talent-acquisition team or an individual in-house recruiter. If the agency is also the employer of record, label it as employer and mark recruitment_agency by what the text states. Renamed from 'recruiter' on 2026-11-29: models and HR usage read 'recruiter' as an in-house person."
+    },
+    "hiring_manager": {
+      "type": "person",
+      "cardinality": "single",
+      "descriptions": {
+        "d0": {
+          "text": "reporting manager",
+          "author": "draft"
+        },
+        "d1": {
+          "text": "The person the candidate will report to in the new role.",
+          "author": "draft"
+        },
+        "d2": {
+          "text": "Find the person the candidate will report to.",
+          "author": "codex/hr_ops"
+        },
+        "d3": {
+          "text": "Extract the name of the person designated as my reporting manager in this job offer.",
+          "author": "qwen3.5:4b/developer"
+        },
+        "d4": {
+          "text": "Who will be my boss in this job?",
+          "author": "claude/candidate"
+        },
+        "d5": {
+          "text": "Locate the reporting manager or hiring manager to whom the role reports.",
+          "author": "gemini/hr_ops"
+        },
+        "d6": {
+          "text": "Identify the designated reporting manager or immediate supervisor to whom the candidate will report upon joining.",
+          "author": "gpt/hr_ops"
+        }
+      },
+      "annotator_notes": "The direct manager named in the letter. Not the signatory, an HR contact or an interviewer, unless the text says they are the manager."
+    },
+    "signatory": {
+      "type": "person",
+      "cardinality": "single",
+      "descriptions": {
+        "d0": {
+          "text": "signatory",
+          "author": "draft"
+        },
+        "d1": {
+          "text": "The person who signs this offer letter on behalf of the employer.",
+          "author": "draft"
+        },
+        "d2": {
+          "text": "Find the person who signs the offer letter on behalf of the employer.",
+          "author": "codex/hr_ops"
+        },
+        "d3": {
+          "text": "Extract the name of the person signing this offer letter.",
+          "author": "qwen3.5:4b/developer"
+        },
+        "d4": {
+          "text": "Who signed this letter from the company side?",
+          "author": "claude/candidate"
+        },
+        "d5": {
+          "text": "Find the authorized signatory who signed or is designated to sign the offer letter.",
+          "author": "gemini/hr_ops"
+        },
+        "d6": {
+          "text": "Identify the authorized representative who signs or is designated to sign the offer letter on behalf of the employer.",
+          "author": "gpt/hr_ops"
+        }
+      },
+      "annotator_notes": "The name in the signature block or a sentence stating who signs. Not the candidate's acceptance signature."
+    },
+    "acceptance_deadline": {
+      "type": "date",
+      "cardinality": "single",
+      "descriptions": {
+        "d0": {
+          "text": "acceptance deadline",
+          "author": "draft"
+        },
+        "d1": {
+          "text": "The last date by which the candidate must accept or return the signed offer.",
+          "author": "draft"
+        },
+        "d2": {
+          "text": "Find the deadline for accepting the offer.",
+          "author": "codex/hr_ops"
+        },
+        "d3": {
+          "text": "Extract the acceptance deadline from this job offer letter.",
+          "author": "qwen3.5:4b/developer"
+        },
+        "d4": {
+          "text": "Till what date can I say yes to this offer?",
+          "author": "claude/candidate"
+        },
+        "d5": {
+          "text": "Locate the final date or deadline by which the candidate must accept the offer.",
+          "author": "gemini/hr_ops"
+        },
+        "d6": {
+          "text": "Find the deadline by which the candidate must formally accept the employment offer.",
+          "author": "gpt/hr_ops"
+        }
+      },
+      "annotator_notes": "Offer validity or return-by date. Not a document or background-check deadline, the letter date or the start date."
+    },
+    "document_deadline": {
+      "type": "date",
+      "cardinality": "single",
+      "descriptions": {
+        "d0": {
+          "text": "document submission deadline",
+          "author": "draft"
+        },
+        "d1": {
+          "text": "The date by which the candidate must submit documents for verification or onboarding.",
+          "author": "draft"
+        },
+        "d2": {
+          "text": "Find the deadline for submitting required documents.",
+          "author": "codex/hr_ops"
+        },
+        "d3": {
+          "text": "Extract the document submission deadline from the job offer letter.",
+          "author": "qwen3.5:4b/developer"
+        },
+        "d4": {
+          "text": "By when do I have to give them my certificates and ID papers?",
+          "author": "claude/candidate"
+        },
+        "d5": {
+          "text": "Find the deadline for submitting pre-onboarding or background verification documents.",
+          "author": "gemini/hr_ops"
+        },
+        "d6": {
+          "text": "Find the deadline by which the candidate must submit the required employment, onboarding or background verification documents.",
+          "author": "gpt/hr_ops"
+        }
+      },
+      "annotator_notes": "Background verification, ID or onboarding paperwork deadline. Not the acceptance deadline."
+    },
+    "joining_bonus": {
+      "type": "amount",
+      "cardinality": "single",
+      "descriptions": {
+        "d0": {
+          "text": "joining bonus",
+          "author": "draft"
+        },
+        "d1": {
+          "text": "A one-time amount paid to the candidate for joining.",
+          "author": "draft"
+        },
+        "d2": {
+          "text": "Find the bonus offered for joining the company.",
+          "author": "codex/hr_ops"
+        },
+        "d3": {
+          "text": "Extract the joining bonus amount mentioned in these job offer letters.",
+          "author": "qwen3.5:4b/developer"
+        },
+        "d4": {
+          "text": "How much extra money do they give me one time just for joining?",
+          "author": "claude/candidate"
+        },
+        "d5": {
+          "text": "Locate any sign-on or joining bonus amount mentioned in the offer.",
+          "author": "gemini/hr_ops"
+        },
+        "d6": {
+          "text": "Find the one-time joining or sign-on bonus payable to the candidate upon commencement of employment or subject to specified conditions.",
+          "author": "gpt/hr_ops"
+        }
+      },
+      "annotator_notes": "Sign-on or joining bonus. Not a relocation allowance, retention bonus, variable pay or annual CTC."
+    },
+    "relocation_allowance": {
+      "type": "amount",
+      "cardinality": "single",
+      "descriptions": {
+        "d0": {
+          "text": "relocation allowance",
+          "author": "draft"
+        },
+        "d1": {
+          "text": "The amount provided to cover the candidate's move to the work location.",
+          "author": "draft"
+        },
+        "d2": {
+          "text": "Find the allowance provided to cover relocation expenses.",
+          "author": "codex/hr_ops"
+        },
+        "d3": {
+          "text": "Extract the relocation allowance amount mentioned in these job offer letters.",
+          "author": "qwen3.5:4b/developer"
+        },
+        "d4": {
+          "text": "How much money do they give me for shifting to the new city?",
+          "author": "claude/candidate"
+        },
+        "d5": {
+          "text": "Find any relocation allowance or moving reimbursement offered for joining.",
+          "author": "gemini/hr_ops"
+        },
+        "d6": {
+          "text": "Find the relocation allowance or reimbursement amount offered to cover expenses associated with moving for employment.",
+          "author": "gpt/hr_ops"
+        }
+      },
+      "annotator_notes": "Relocation or moving support. Not a joining bonus or a recurring allowance such as HRA."
+    },
+    "candidate": {
+      "type": "person",
+      "cardinality": "single",
+      "descriptions": {
+        "d0": {
+          "text": "candidate",
+          "author": "draft"
+        },
+        "d1": {
+          "text": "The person receiving this offer of employment.",
+          "author": "draft"
+        },
+        "d2": {
+          "text": "Find the person receiving the job offer.",
+          "author": "codex/hr_ops"
+        },
+        "d3": {
+          "text": "Find the name of the candidate listed in this job offer letter.",
+          "author": "qwen3.5:4b/developer"
+        },
+        "d4": {
+          "text": "Whose name is this offer letter written for?",
+          "author": "claude/candidate"
+        },
+        "d5": {
+          "text": "Identify the full name of the candidate receiving the job offer.",
+          "author": "gemini/hr_ops"
+        },
+        "d6": {
+          "text": "Identify the full name of the prospective employee to whom the employment offer is addressed.",
+          "author": "gpt/hr_ops"
+        }
+      },
+      "annotator_notes": "Usually the addressee. Unpaired field: labelled for breadth, not swapped."
+    },
+    "start_date": {
+      "type": "date",
+      "cardinality": "single",
+      "descriptions": {
+        "d0": {
+          "text": "start date",
+          "author": "draft"
+        },
+        "d1": {
+          "text": "The date the candidate's employment begins.",
+          "author": "draft"
+        },
+        "d2": {
+          "text": "Find the date the candidate is expected to start work.",
+          "author": "codex/hr_ops"
+        },
+        "d3": {
+          "text": "Find the start date of employment mentioned in the offer letter.",
+          "author": "qwen3.5:4b/developer"
+        },
+        "d4": {
+          "text": "From which day do I have to start coming to work?",
+          "author": "claude/candidate"
+        },
+        "d5": {
+          "text": "Locate the proposed joining date or start date of employment.",
+          "author": "gemini/hr_ops"
+        },
+        "d6": {
+          "text": "Find the proposed or confirmed date on which the candidate is expected to commence employment.",
+          "author": "gpt/hr_ops"
+        }
+      },
+      "annotator_notes": "Date of joining. Unpaired field."
+    },
+    "base_salary": {
+      "type": "amount",
+      "cardinality": "single",
+      "descriptions": {
+        "d0": {
+          "text": "base salary",
+          "author": "draft"
+        },
+        "d1": {
+          "text": "The candidate's fixed base pay, before bonuses and allowances.",
+          "author": "draft"
+        },
+        "d2": {
+          "text": "Find the candidate’s base salary, excluding bonuses and other compensation.",
+          "author": "codex/hr_ops"
+        },
+        "d3": {
+          "text": "Find the base salary amount stated in this job offer letter.",
+          "author": "qwen3.5:4b/developer"
+        },
+        "d4": {
+          "text": "What is my fixed salary without any bonus or extra allowances?",
+          "author": "claude/candidate"
+        },
+        "d5": {
+          "text": "Find the fixed base salary or basic pay component stated in the offer.",
+          "author": "gemini/hr_ops"
+        },
+        "d6": {
+          "text": "Find the fixed base salary payable to the employee, excluding bonuses, variable compensation, equity and separately stated benefits.",
+          "author": "gpt/hr_ops"
+        }
+      },
+      "annotator_notes": "Fixed or basic pay as stated. Not CTC, gross including allowances, or variable pay. Unpaired field."
+    },
+    "annual_ctc": {
+      "type": "amount",
+      "cardinality": "single",
+      "descriptions": {
+        "d0": {
+          "text": "CTC",
+          "author": "draft"
+        },
+        "d1": {
+          "text": "The total annual cost to company of the candidate's compensation package.",
+          "author": "draft"
+        },
+        "d2": {
+          "text": "Find the candidate’s annual cost to company (CTC).",
+          "author": "codex/hr_ops"
+        },
+        "d3": {
+          "text": "Extract the total compensation cost including allowances for this job offer.",
+          "author": "qwen3.5:4b/developer"
+        },
+        "d4": {
+          "text": "What is the full yearly package they are offering me?",
+          "author": "claude/candidate"
+        },
+        "d5": {
+          "text": "Locate the total annual cost to company or overall compensation package.",
+          "author": "gemini/hr_ops"
+        },
+        "d6": {
+          "text": "Find the total annual cost to company representing the overall employment compensation package, including applicable salary components, incentives and employer contributions.",
+          "author": "gpt/hr_ops"
+        }
+      },
+      "annotator_notes": "Total annual package as stated. Unpaired field."
+    },
+    "work_location": {
+      "type": "location",
+      "cardinality": "single",
+      "descriptions": {
+        "d0": {
+          "text": "work location",
+          "author": "draft"
+        },
+        "d1": {
+          "text": "The place where the candidate will normally work.",
+          "author": "draft"
+        },
+        "d2": {
+          "text": "Find the location where the candidate will work.",
+          "author": "codex/hr_ops"
+        },
+        "d3": {
+          "text": "Please extract the work location from the job offer letter.",
+          "author": "qwen3.5:4b/developer"
+        },
+        "d4": {
+          "text": "In which city or office do I have to go for work?",
+          "author": "claude/candidate"
+        },
+        "d5": {
+          "text": "Find the primary office city or work location assigned for the role.",
+          "author": "gemini/hr_ops"
+        },
+        "d6": {
+          "text": "Identify the designated primary work location, duty station or office location assigned to the candidate.",
+          "author": "gpt/hr_ops"
+        }
+      },
+      "annotator_notes": "City or office of work. Not the registered office or the recruitment agency's address. Unpaired field."
+    }
+  }
+}
