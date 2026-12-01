@@ -6,7 +6,7 @@ A controlled benchmark for **role-aware extraction with abstention**. Given a do
 - return **no match** when only the look-alike is present;
 - give the same answer whichever of several wordings describes the field.
 
-Status: **private draft** (v0.1, 2026-11-30). Synthetic offer letters only. A real-document slice is planned. The research behind this benchmark lives in the `nlu-regex` repo (`next_v2/experiment/REPORT.md`).
+Status: **draft** (v0.1, 2026-11-30; reference results updated 2026-12-01). Synthetic offer letters only. A real-document slice is planned. The research behind this benchmark lives in [nlu-regex](https://github.com/asadani/nlu-regex) ([REPORT.md](https://github.com/asadani/nlu-regex/blob/master/next_v2/experiment/REPORT.md)).
 
 ## What makes it different
 
@@ -103,9 +103,27 @@ data/      splits and manifests
 | CalOn 0.6B | 0.705 | 0.615 | 0.465 | 0.722 |
 | GLiNER2.5-Decide on GLiNER top-3 | 0.796 | 0.751 | 0.816 | 0.763 |
 | typed proposer + fine-tuned 142M cross-encoder | 0.862 | 0.781 | 0.080 | 0.905 |
+| qwen3.5:9b, local, whole-letter extract | 0.960 | 0.937 | 0.185 | 0.953 |
+| gemma4:e4b, local, whole-letter extract | 0.929 | 0.891 | 0.390 | 0.909 |
+| ministral-3:8b, local, whole-letter extract | 0.908 | 0.884 | 0.174 | 0.903 |
+| qwen3.5:4b, local, whole-letter extract | 0.907 | 0.880 | 0.340 | 0.896 |
+| ministral-3:8b, local, picks among the typed candidates | 0.813 | 0.782 | 0.186 | 0.846 |
+| Claude Haiku 5.5, hosted reference, picks among the typed candidates | 0.988 | 0.985 | 0.103 | 0.984 |
+| Claude Haiku 5.5, hosted reference, whole-letter extract | 0.929 | 0.910 | 0.151 | 0.922 |
 
-Hardware, revisions and commands are in the `nlu-regex` report.
+- **LLM rows** use the model's answer as returned, with no threshold: Ollama, temperature 0, JSON-schema output; Haiku via OpenRouter.
+- **Worst description:** the lowest recall across d0–d6.
+- **No system meets both targets yet:** worst-description recall ≥ 0.90 and absent false matches ≤ 0.10.
 
-## License
+Hardware, revisions, CIs and commands are in the [nlu-regex report](https://github.com/asadani/nlu-regex/blob/master/next_v2/experiment/REPORT.md).
 
-To be decided before any public release. The data is synthetic and was generated with a local model (Qwen3.5-4B) and hand-written templates.
+## Licence
+
+- **Code** (`tools/`, `regenerate.sh`): Apache-2.0, see [LICENSE](LICENSE).
+- **Data and specification** (`data/`, `pools/`, `spec/`) and this README: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+  - The letters are synthetic, made from hand-written templates (G1) and templates written by Qwen3.5-4B (G2, Apache-2.0) with a hand review.
+  - Every organisation and person in them is fictional.
+
+## Citation
+
+See [CITATION.cff](CITATION.cff). If you use the benchmark, please cite this repository.

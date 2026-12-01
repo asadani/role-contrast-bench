@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, please cite it as below."
+title: "role-contrast-bench: a controlled benchmark for role-aware extraction with abstention"
+type: dataset
+authors:
+  - family-names: Sadani
+    given-names: Anuj
+version: "0.1"
+date-released: 2026-11-30
+license: CC-BY-4.0
+repository-code: "https://github.com/asadani/role-contrast-bench"
+keywords:
+  - information extraction
+  - abstention
+  - benchmark
+  - look-alike fields
+  - document understanding
