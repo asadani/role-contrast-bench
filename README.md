@@ -8,6 +8,8 @@ A controlled benchmark for **role-aware extraction with abstention**. Given a do
 
 Status: **draft** (v0.1, 2026-11-30; reference results updated 2026-12-01). Synthetic offer letters only. A real-document slice is planned. The research behind this benchmark lives in [nlu-regex](https://github.com/asadani/nlu-regex) ([REPORT.md](https://github.com/asadani/nlu-regex/blob/master/next_v2/experiment/REPORT.md)).
 
+Also on Hugging Face: [anujs/role-contrast-offer-letters](https://huggingface.co/datasets/anujs/role-contrast-offer-letters). The reference verifier is [anujs/role-verifier-offer-small](https://huggingface.co/anujs/role-verifier-offer-small).
+
 ## What makes it different
 
 Each ingredient has prior work: null scoring (ExtractBench, ExStrucTiny), entity roles (RealKIE), schema paraphrase (SGD-X, RUIE-Bench) and contrast sets (Gardner et al. 2020). What this benchmark adds is the combination, controlled so that shortcuts can be detected:
