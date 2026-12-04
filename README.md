@@ -102,6 +102,7 @@ data/      splits and manifests
 | System | Recall | Worst description | Absent FP | F1 |
 |---|---|---|---|---|
 | GLiNER2.5-base | 0.867 | 0.846 | 0.661 | 0.842 |
+| GLiFormer 0.4B v1.5 | 0.771 | 0.689 | 0.502 | 0.795 |
 | CalOn 0.6B | 0.705 | 0.615 | 0.465 | 0.722 |
 | GLiNER2.5-Decide on GLiNER top-3 | 0.796 | 0.751 | 0.816 | 0.763 |
 | typed proposer + fine-tuned 142M cross-encoder | 0.862 | 0.781 | 0.080 | 0.905 |
@@ -115,6 +116,7 @@ data/      splits and manifests
 
 - **LLM rows** use the model's answer as returned, with no threshold: Ollama, temperature 0, JSON-schema output; Haiku via OpenRouter.
 - **Worst description:** the lowest recall across d0–d6.
+- **GLiFormer** (`knowledgator/gliformer-0.4b-v1.5`, added 2026-12-04): run like GLiNER, with "name : description" as the field label, because `gliformer` 0.1.5 does not pass a text field's `$description` to the model.
 - **No system meets both targets yet:** worst-description recall ≥ 0.90 and absent false matches ≤ 0.10.
 
 Hardware, revisions, CIs and commands are in the [nlu-regex report](https://github.com/asadani/nlu-regex/blob/master/next_v2/experiment/REPORT.md).
